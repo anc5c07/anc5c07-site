@@ -15,6 +15,7 @@ This is a collection of written works I've issued or contributed to. I often tak
 
 |date|type|role|title|
 |---|---|---|---|
+|2026-12-13|zoning case response|solo issuer|[Letter in support of BZA Application 20278A: 3015 25th St NE - Technical Correction](https://drive.google.com/file/d/1SNpsQRW_3hmQxrIZpylnm3oUyKHFk4AZ)|
 |2026-09-23|project response|solo issuer|[Comments on the September 2026 Revised Design for the Langdon Park Community Center Modernization Project](https://drive.google.com/file/d/1w9QfPcB__dFGKI-U2qV50lNVkReVaIMB)|
 |2026-07-14|DDOT project response|solo issuer|[Supporting Proposed Safety Improvements on South Dakota Ave NE and Hamlin St NE](https://drive.google.com/file/d/1l_nJ59-40QNj-qXTxHb52O4_OOxtjsKt)|
 |2026-06-11|ANC 5C resolution|drafter, co-sponsor|[Resolution Regarding DDOT Projects near Model Cities Senior Wellness Center and Langdon Elementary School](https://drive.google.com/file/d/1j889ZPVg59bt7sHCgk833a6BPTEULdNe/)|
