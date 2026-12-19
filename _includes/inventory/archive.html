@@ -1,0 +1,78 @@
+<style>
+#inventory details {border-bottom:1px solid #8886;scroll-margin-top:6rem}
+#inventory summary {cursor:pointer;padding:.85em 0;font-weight:700}
+#inventory summary small {display:block;font-weight:400}
+#inventory details:target {border-left:3px solid currentColor;padding-left:1em}
+#inventory h2 {scroll-margin-top:6rem}
+#inventory nav a {display:inline-block;margin-right:1em}
+#inventory .btn {
+  margin: 1em 0.25em 0 0;
+}
+
+#inventory .btn[hidden] {
+  display: none;
+}
+@media print {#inventory nav,#inventory button {display:none}}
+</style>
+<div id="inventory" markdown="0">
+  <nav aria-label="Project status">
+    {% for group in page.groups %}
+      {% assign items = page.projects | where: "status", group.name %}
+      {% if items.size > 0 %}
+        <a href="#{{ group.name | slugify }}"
+          class="btn btn--{{ group.style }}">
+          {{ group.emoji }} {{ group.name }}
+        </a>
+      {% endif %}
+    {% endfor %}
+  </nav>
+  <button type="button" class="btn btn--primary" hidden data-open="yes">
+    Expand All
+  </button>
+  <button type="button" class="btn btn--primary" hidden data-open="no">
+    Collapse All
+  </button>
+  {% for group in page.groups %}
+    {% assign items = page.projects | where: "status", group.name %}
+    {% if items.size > 0 %}
+      <h2 id="{{ group.name | slugify }}">{{ group.emoji }} {{ group.name }}</h2>
+      <p>{{ group.description | escape }}</p>
+      {% for project in items %}
+        <details id="{{ project.slug | escape }}">
+          <summary>{{ group.emoji }} {{ project.title | escape }}{% if project.milestone %}<small>{{ project.milestone | escape }}</small>{% endif %}</summary>
+          {% assign entry_path = project.slug | prepend: "inventory/" | append: ".md" %}
+          {% capture entry_body %}{% include {{ entry_path }} %}{% endcapture %}
+          {{ entry_body | markdownify }}
+          <p><small><a href="#{{ project.slug | escape }}">Link to this entry</a></small></p>
+        </details>
+      {% endfor %}
+    {% endif %}
+  {% endfor %}
+</div>
+<script>
+(function () {
+  const root = document.getElementById('inventory');
+  const entries = Array.from(root.querySelectorAll('details'));
+  function reveal() {
+    const entry = document.getElementById(location.hash.slice(1));
+    if (entries.includes(entry)) {
+      entry.open = true;
+      entry.scrollIntoView();
+    }
+  }
+  root.querySelectorAll('button[data-open]').forEach(button => {
+    button.hidden = false;
+    button.onclick = () => entries.forEach(entry => entry.open = button.dataset.open === 'yes');
+  });
+  window.addEventListener('hashchange', reveal);
+  reveal();
+  let closed;
+  window.addEventListener('beforeprint', () => {
+    closed = entries.filter(entry => !entry.open);
+    closed.forEach(entry => entry.open = true);
+  });
+  window.addEventListener('afterprint', () => {
+    if (closed) closed.forEach(entry => entry.open = false);
+  });
+})();
+</script>
