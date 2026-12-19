@@ -4,8 +4,6 @@ Neighbors had been asking for years for DDOT to slow drivers down on the stretch
 
 ### How it happened
 
-### How it happened
-
 Many of us [began advocating for relief from egregious speeding here in 2021](https://x.com/vjkapur/status/1453386972739907587), building on decades of work by other neighbors, and I made it a campaign priority in 2022.
 
 A month into my first term, on February 3, 2023, 22-year-old Andy Cariño died after reaching approximately 100 mph on this stretch of roadway, an incident [caught in full by a neighbor’s security camera](https://x.com/vjkapur/status/1622626769495883781). DDOT’s post-fatality response protocols were far more nebulous then, but they were our best shot at finally securing investment in safety here, so I pushed. Hard.

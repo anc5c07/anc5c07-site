@@ -3,7 +3,7 @@ layout: single
 permalink: /inventory/
 last_modified_at: 2026-12-19
 title: "Inventory"
-excerpt: "stuff we did"
+excerpt: "What we accomplished and what comes next."
 header:
   overlay_image: /assets/images/langdon-crossing/complete.png
   caption: "[Langdon Park Crossing](/assets/images/langdon-crossing/complete.png)"

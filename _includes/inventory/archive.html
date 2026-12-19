@@ -32,11 +32,12 @@
   <button type="button" class="btn btn--primary" hidden data-open="no">
     Collapse All
   </button>
+
   {% for group in page.groups %}
     {% assign items = page.projects | where: "status", group.name %}
     {% if items.size > 0 %}
-      <h2 id="{{ group.name | slugify }}">{{ group.emoji }} {{ group.name }}</h2>
-      <p>{{ group.description | escape }}</p>
+      <!--h1 id="{{ group.name | slugify }}">{{ group.name }}</h1>
+      <p>{{ group.description | escape }}</p-->
       {% for project in items %}
         <details id="{{ project.slug | escape }}">
           <summary>{{ group.emoji }} {{ project.title | escape }}{% if project.milestone %}<small>{{ project.milestone | escape }}</small>{% endif %}</summary>
