@@ -1,17 +1,4 @@
-<style>
-#inventory .inventory-photo {
-  margin-bottom: 1em;
-}
-
-#inventory .inventory-photo img {
-  display: block;
-  margin-bottom: 0;
-}
-
-#inventory .inventory-photo figcaption:empty {
-  display: none;
-}
-</style>
+{% assign caption = include.caption | default: "" | strip %}
 <figure class="inventory-photo">
   <a href="{{ include.image | relative_url }}">
     <img src="{{ include.optimized | relative_url }}"
@@ -21,9 +8,7 @@
          loading="lazy"
          decoding="async">
   </a>
-  {% if include.caption != blank or include.credit != blank %}
-    <figcaption>
-      {% if include.caption != blank %}{{ include.caption | escape }}{% endif %}
-    </figcaption>
+  {% if caption != "" %}
+    <figcaption>{{ caption | escape }}</figcaption>
   {% endif %}
 </figure>
