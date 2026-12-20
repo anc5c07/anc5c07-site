@@ -1,4 +1,11 @@
-![Fire]({{ '/assets/images/fire.jpg' | relative_url }})
+{% comment %}
+When an entry has a photo, generate its derivative with:
+python scripts/optimize_inventory_images.py --output assets/images/inventory-optimized/<entry-slug>.webp assets/images/<source-path>
+
+Then add:
+{% include inventory/photo.html image="/assets/images/<source-path>" optimized="/assets/images/inventory-optimized/<entry-slug>.webp" alt="<descriptive alt text>" width="<output width>" height="<output height>" %}
+Use the dimensions reported by the script. Caption and credit are optional parameters.
+{% endcomment %}
 
 [Lead with the result and date. For unfinished work, name the exact milestone and what’s still missing.]
 

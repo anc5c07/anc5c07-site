@@ -60,7 +60,7 @@ projects:
 # Copy the four lines above for each new entry. The slug is also the filename and anchor.
 ---
 
-It has been an honor to represent Single-Member District 5C07 for the past four years. I did not run for re-election in 2026, and Commissioner-elect Latoyia Allen will take office in January 2027. I have full confidence in her to continue the important work of advancing investments in our community, managing the affairs of ANC 5C, and helping constituents navigate DC agencies as a new Mayor takes office and both the Council and our Commission welcome many new members.
+**It has been an honor to represent Single-Member District 5C07 for the past four years. I did not run for re-election in 2026, and Commissioner-elect Latoyia Allen will take office in January 2027.** I have full confidence in her to continue the important work of advancing investments in our community, managing the affairs of ANC 5C, and helping constituents navigate DC agencies as a new Mayor takes office and both the Council and our Commission welcome many new members.
 
 Being an ANC Commissioner is consequential work, and we should take seriously both who holds the office and how we support and/or challenge them. I often hear the position described as powerless or thankless; in my experience, it is absolutely neither. When even basic investments in housing and infrastructure are politically contentious, progress depends on elected representatives using their mandate to exercise informed, independent judgment and act decisively in the long-term interests of the community. And while the job may not pay in money, helping make our neighborhood safer and more livable for my family and my neighbors has been a reward no salary could replace.
 

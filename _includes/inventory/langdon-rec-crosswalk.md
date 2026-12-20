@@ -1,5 +1,9 @@
-![Langdon Park crossing]({{ '/assets/images/langdon-crossing/complete.png' | relative_url }})
-
+{% include inventory/photo.html
+   image="/assets/images/langdon-crossing/complete.png"
+   optimized="/assets/images/inventory-optimized/langdon-crossing.webp"
+   alt="Raised crosswalk and pedestrian signs on 20th Street NE"
+   width="1200" height="900"
+%}
 In April 2024, DDOT raised the crosswalk on 20th St NE in front of Langdon Rec Center. The crosswalk itself now doubles as a speedhump.
 
 Neighbors had been asking for years for DDOT to slow drivers down on the stretch of 20th St that bisects Langdon Park. On February 3, 2023, Andy Cariño died in a crash on that stretch of 20th St.

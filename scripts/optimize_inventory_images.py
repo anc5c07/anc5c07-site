@@ -3,14 +3,9 @@
 
 import argparse
 from pathlib import Path
+from typing import Optional
 
-try:
-    from PIL import Image, ImageOps
-except ImportError as exc:
-    raise SystemExit(
-        "Pillow is required. Install it in your Python environment with: "
-        "python -m pip install Pillow"
-    ) from exc
+from PIL import Image, ImageOps
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -18,7 +13,12 @@ IMAGE_ROOT = (ROOT / "assets" / "images").resolve()
 OUTPUT_ROOT = IMAGE_ROOT / "inventory-optimized"
 
 
-def optimize(source_path: str, max_width: int, quality: int) -> tuple[Path, int, int]:
+def optimize(
+    source_path: str,
+    max_width: int,
+    quality: int,
+    output_path: Optional[str] = None,
+) -> tuple[Path, int, int]:
     source = Path(source_path).expanduser()
     if not source.is_absolute():
         source = (Path.cwd() / source).resolve()
@@ -36,7 +36,22 @@ def optimize(source_path: str, max_width: int, quality: int) -> tuple[Path, int,
     if relative_source.parts[0] == "inventory-optimized":
         raise ValueError(f"source is already an inventory derivative: {source}")
 
-    destination = (OUTPUT_ROOT / relative_source).with_suffix(".webp")
+    if output_path is None:
+        destination = (OUTPUT_ROOT / relative_source).with_suffix(".webp")
+    else:
+        destination = Path(output_path).expanduser()
+        if not destination.is_absolute():
+            destination = ROOT / destination
+        destination = destination.resolve()
+        try:
+            destination.relative_to(OUTPUT_ROOT.resolve())
+        except ValueError as exc:
+            raise ValueError(
+                f"output must be inside {OUTPUT_ROOT}: {destination}"
+            ) from exc
+        if destination.suffix.lower() != ".webp":
+            raise ValueError(f"output must use the .webp extension: {destination}")
+
     destination.parent.mkdir(parents=True, exist_ok=True)
 
     with Image.open(source) as original:
@@ -67,6 +82,10 @@ def main() -> None:
         default=82,
         help="WebP quality from 1 to 100 (default: 82)",
     )
+    parser.add_argument(
+        "--output",
+        help="optional WebP destination under assets/images/inventory-optimized/",
+    )
     parser.add_argument("sources", nargs="+", help="source images under assets/images/")
     args = parser.parse_args()
 
@@ -74,10 +93,14 @@ def main() -> None:
         parser.error("--max-width must be positive")
     if not 1 <= args.quality <= 100:
         parser.error("--quality must be between 1 and 100")
+    if args.output and len(args.sources) != 1:
+        parser.error("--output can only be used with one source image")
 
     for source in args.sources:
         try:
-            destination, width, height = optimize(source, args.max_width, args.quality)
+            destination, width, height = optimize(
+                source, args.max_width, args.quality, args.output
+            )
         except (OSError, ValueError) as exc:
             parser.error(str(exc))
         print(f"{destination.relative_to(ROOT)} ({width}x{height})")

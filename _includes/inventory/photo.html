@@ -1,0 +1,29 @@
+<style>
+#inventory .inventory-photo {
+  margin-bottom: 1em;
+}
+
+#inventory .inventory-photo img {
+  display: block;
+  margin-bottom: 0;
+}
+
+#inventory .inventory-photo figcaption:empty {
+  display: none;
+}
+</style>
+<figure class="inventory-photo">
+  <a href="{{ include.image | relative_url }}">
+    <img src="{{ include.optimized | relative_url }}"
+         alt="{{ include.alt | escape }}"
+         width="{{ include.width }}"
+         height="{{ include.height }}"
+         loading="lazy"
+         decoding="async">
+  </a>
+  {% if include.caption != blank or include.credit != blank %}
+    <figcaption>
+      {% if include.caption != blank %}{{ include.caption | escape }}{% endif %}
+    </figcaption>
+  {% endif %}
+</figure>
