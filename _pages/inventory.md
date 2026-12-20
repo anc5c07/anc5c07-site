@@ -5,8 +5,8 @@ last_modified_at: 2026-12-19
 title: "Inventory"
 excerpt: "What we accomplished and what comes next."
 header:
-  overlay_image: /assets/images/langdon-crossing/complete.png
-  caption: "[Langdon Park Crossing](/assets/images/langdon-crossing/complete.png)"
+  overlay_image: /assets/images/gfm-emptying.jpg
+  caption: "[Good Food Market in the waning days](/assets/images/gfm-emptying.jpg)"
 topics:
   - name: Traffic Safety/Optionality
     emoji: "🚸"

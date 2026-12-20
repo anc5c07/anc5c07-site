@@ -1,3 +1,5 @@
+![Fire]({{ '/assets/images/fire.jpg' | relative_url }})
+
 [Lead with the result and date. For unfinished work, name the exact milestone and what’s still missing.]
 
 [What problem did people face here? What specifically did you ask for?]
