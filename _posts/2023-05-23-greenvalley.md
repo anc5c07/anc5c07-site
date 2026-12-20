@@ -53,13 +53,13 @@ All of this creates four components of necessary relief:
 - **Special Exception: The penthouse enclosing wall requirements** of `Subtitle C § 1503.4`: the new elevator enclosure, in not rising as high as the existing penthouse elevator enclosure, creates a non-uniform penthouse height, which in turn creates another needed exception.
 
 ### Photos and Elevations
-[![View from West (24th St NE)](/assets/images/greenvalley/from-24th.jpg)](/assets/images/greenvalley/from-24th.jpg)
+[![View from West (24th St NE)]({{ '/assets/images/greenvalley/from-24th.jpg' | relative_url }})]({{ '/assets/images/greenvalley/from-24th.jpg' | relative_url }})
 <p class="caption">The current view standing on the 24th St sidewalk, showing the loading zone (in use) in the rear, where the new elevator enclosure would be built</p>
 <hr>
-[![East/West Elevations](/assets/images/greenvalley/east-west-elevation.png)](/assets/images/greenvalley/east-west-elevation.png)
+[![East/West Elevations]({{ '/assets/images/greenvalley/east-west-elevation.png' | relative_url }})]({{ '/assets/images/greenvalley/east-west-elevation.png' | relative_url }})
 <p class="caption">Elevation Diagrams from east and west, showing the elevator enclosure joining the building against the existing elevator enclosure along the northern (rear) face of the building</p>
 <hr>
-[![New Entryway and Mailboxes](/assets/images/greenvalley/entryway-mailboxes.png)](/assets/images/greenvalley/entryway-mailboxes.png)
+[![New Entryway and Mailboxes]({{ '/assets/images/greenvalley/entryway-mailboxes.png' | relative_url }})]({{ '/assets/images/greenvalley/entryway-mailboxes.png' | relative_url }})
 <p class="caption">A diagram showing the expansion of the entry vestibule and the ADA-complaint mailboxes to be added. As the entryway is set back rather far from Franklin St NE; there would be minimal change to the public view of the building</p>
 
 ## History
@@ -103,16 +103,16 @@ I can't guarantee perfect conveyence of information to every stakeholder on ever
 
 |method|outreach performed|
 |---|---|
-|tracker|This building was added to the [Real Estate Development Tracker](/development/) on 5/23/2023 around noon ET|
+|tracker|This building was added to the [Real Estate Development Tracker]({{ '/development/' | relative_url }}) on 5/23/2023 around noon ET|
 |website|This info page was first posted to this website on 5/23/2023 around noon ET|
 |meetings|See below for [Meeting History](#meeting-history)|
-|[paper flyer](/flyers/)|A neighbor created and distributed [a paper flyer about the case and 5/24 SMD meeting](/assets/documents/flyer-greenvalley-20230524.pdf) to nearby neighbors. My [May/June dispatch flyer](/assets/documents/flyer-20230525.pdf) contains Green Valley's zoning relief as the first top-of-mind issue, and [my prints of the flyer](https://twitter.com/anc5c07/status/1662169831867547662) also have [a backside](/assets/documents/flyer-greenvalley-20230526.pdf) directed at Green Valley Apartments residents that I've been passing to residents (and in stacks to place in common areas). I also posted [a full-page version](/assets/documents/flyer-greenvalley-20230526-fullpage.pdf) of that message [in various places](https://twitter.com/anc5c07/status/1662516701202620417) around the building.|
+|[paper flyer]({{ '/flyers/' | relative_url }})|A neighbor created and distributed [a paper flyer about the case and 5/24 SMD meeting]({{ '/assets/documents/flyer-greenvalley-20230524.pdf' | relative_url }}) to nearby neighbors. My [May/June dispatch flyer]({{ '/assets/documents/flyer-20230525.pdf' | relative_url }}) contains Green Valley's zoning relief as the first top-of-mind issue, and [my prints of the flyer](https://twitter.com/anc5c07/status/1662169831867547662) also have [a backside]({{ '/assets/documents/flyer-greenvalley-20230526.pdf' | relative_url }}) directed at Green Valley Apartments residents that I've been passing to residents (and in stacks to place in common areas). I also posted [a full-page version]({{ '/assets/documents/flyer-greenvalley-20230526-fullpage.pdf' | relative_url }}) of that message [in various places](https://twitter.com/anc5c07/status/1662516701202620417) around the building.|
 
 ### Meeting History
 
 |date|body|summary|
 |---|---|---|
-|[5/24/2023](/issues/20230524-jointmeeting/)|[SMD 5B06/5C07]((/issues/20230524-jointmeeting/))|The property manager and architect presented on the plans and answered questions from the Commissioner and community|
+|[5/24/2023]({{ '/issues/20230524-jointmeeting/' | relative_url }})|[SMD 5B06/5C07]({{ '/issues/20230524-jointmeeting/' | relative_url }})|The property manager and architect presented on the plans and answered questions from the Commissioner and community|
 |6/14/2023|ANC 5C Committee-of-the-Whole meeting|Discussed and placed on the agenda for the 6/21 Full-Commission meeting.|
 |6/21/2023|ANC 5C|Commissioner-led presentation and approval of report recommending approval|
 

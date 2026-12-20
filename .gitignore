@@ -2,5 +2,6 @@
 .idea
 .jekyll-cache
 _site
+_site_archive
 Gemfile.lock
 notes

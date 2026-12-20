@@ -12,8 +12,8 @@ I try to incorporate chances to advocate to targeted decisionmakers (or their pu
 
 |act on|if you care about|
 |---|---|
-|[The HAWK signal at RIA/Thayer](/issues/ria-thayer/#community-action)|traffic safety in our neighborhood|
-|[2001 Rhode Island Ave NE](/issues/2001ria/#community-action)|more homes and retail spaces on RIA|
+|[The HAWK signal at RIA/Thayer]({{ '/issues/ria-thayer/#community-action' | relative_url }})|traffic safety in our neighborhood|
+|[2001 Rhode Island Ave NE]({{ '/issues/2001ria/#community-action' | relative_url }})|more homes and retail spaces on RIA|
 
 #### tips for a good letter
 - **Be respectful;** use honorifics instead of first names, and thank folks for their service no matter how you may feel about it

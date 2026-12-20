@@ -70,13 +70,13 @@ Institutions along the whole corridor spelled out:
   - publicly accessible playground and field as Burroughs ES
   - Dwight Mosley Park and Taft Field
   - Bunker Hill Triangle Park
-- Langdon Park's many unique amenities for the area: a [soon-to-be-modernized recreation center](/issues/langdonrec), a public pool, a skate park
+- Langdon Park's many unique amenities for the area: a [soon-to-be-modernized recreation center]({{ '/issues/langdonrec' | relative_url }}), a public pool, a skate park
 - a senior assisted living facility (Department of Aging and Community Living's center on the 2500 block)
 - a pediatric rehabilitation facility ([Children's National's HSC Pediatric Center](https://childrensnational.org/hsc))
 - two pediatric dentists:
   - Ivy City Pediatric Dentistry (just off the corridor in Ivy City)
   - Children's Choice Pediatric Dentistry (a couple block to the east on Bunker Hill)
-- two forest patches (Langdon Park's and the [South Langdon/Queens Chapel/Paper Street Forest Patch](/issues/paperstreetforestpatch/))
+- two forest patches (Langdon Park's and the [South Langdon/Queens Chapel/Paper Street Forest Patch]({{ '/issues/paperstreetforestpatch/' | relative_url }}))
 - Douglas Development's [NewCityDC project](https://douglasdevelopment.com/properties/new-city-dc/)
 - other large institutional landmasses (Howard University Divinity School, Franciscan Monastery, and US Arboretum just off the corridor)
 - important retail areas:
@@ -105,7 +105,7 @@ As the roadway is 42' wide, with 37' consistently allocated north of Bryant to o
 #### RIA to Irving
 This span is marked as having existing infrastructure in the MoveDC plans, but there hasn't been any since around 2015 when the roadway was repaved and the lanes weren't repainted. At around 35' of crosswidth with only one travel lane in each direction and no parking, this roadway is already primed for introducing bike lanes, as it would just be a matter of right-sizing the travel lanes and would not remove any existing parking.
 
-I'm hopeful at least a quick painted extension of the existing lanes (mirroring the span from Montana to Bryant) could occur as part of the public space work for the [1800 Hamlin St NE](/issues/1800hamlin) development.
+I'm hopeful at least a quick painted extension of the existing lanes (mirroring the span from Montana to Bryant) could occur as part of the public space work for the [1800 Hamlin St NE]({{ '/issues/1800hamlin' | relative_url }}) development.
 
 Should an upgrade south of RIA occur, we should seek to get this span included as it's considered existing by the MoveDC map and should be an easy lift.
 
@@ -121,7 +121,7 @@ I'm on the lookout for other options/ideas here.
 Some notes on the street parking here (moving south to north):
 - **Irving to Newton**: residential parking usage is relatively low, and could likely be carried over to cross streets
 - **Newton to Otis:** the 3600 block is a dense stretch of rowhouses with heavy street parking utilization; buy-in from these residents would be important
-- **Randolph to SDA:** This is a transitional block with no parking and a left-turn pocket lane onto SDA for northbound traffic; some considerations here could be given as part of the upcoming [South Dakota Ave project](/issues/sda/)
+- **Randolph to SDA:** This is a transitional block with no parking and a left-turn pocket lane onto SDA for northbound traffic; some considerations here could be given as part of the upcoming [South Dakota Ave project]({{ '/issues/sda/' | relative_url }})
 - **SDA to Varnum/Michigan:** The parking lane switches from the west/southbound side to the east/northbound side
 
 ### Nearby Projects
@@ -150,14 +150,14 @@ From Montana Ave NE to Rhode Island Ave NE, 18th St NE is 42 feet wide, typicall
 - a 5-foot bike lane, running between the parking lane and driving lane in one given direction
 
 ### Montana to Bryant
-[![Looking south from Bryant](/assets/images/18thst/south-from-bryant.jpg)](/assets/images/18thst/south-from-bryant.jpg)
+[![Looking south from Bryant]({{ '/assets/images/18thst/south-from-bryant.jpg' | relative_url }})]({{ '/assets/images/18thst/south-from-bryant.jpg' | relative_url }})
 <p class="caption">Looking south from Bryant</p>
 This is the only segment that deviates from the above standard form, and for which the bike lanes run in both directions.
 - **north-bound** the 5-foot painted bike lane runs between a 13-foot driving lane and the curb, in an area with a few very wide curb cuts
 - **south-bound** the 5-foot painted bike lane runs between an 8-foot delineated parking lane and a 10-foot drive lane
 
 ### Bryant switch
-[![Looking north to Bryant](/assets/images/18thst/north-to-bryant.jpg)](/assets/images/18thst/north-to-bryant.jpg)
+[![Looking north to Bryant]({{ '/assets/images/18thst/north-to-bryant.jpg' | relative_url }})]({{ '/assets/images/18thst/north-to-bryant.jpg' | relative_url }})
 <p class="caption">Looking north to Bryant</p>
 At Bryant, which has decent visibility, the roadway realigns to standard form on the north side:
 - **north-bound** the bike lane jumps to the left to accommodate the introduction of a north-bound parking lane and a shrinking (13 feet to 10 feet) north-bound drive lane
@@ -165,44 +165,44 @@ At Bryant, which has decent visibility, the roadway realigns to standard form on
 - **the double-yellow** center-line jumps to the west looking north, with a dotted guideline painted through the intersection
 
 ### Bryant to Douglas
-[![Looking south to Channing](/assets/images/18thst/south-to-channing.jpg)](/assets/images/18thst/south-to-channing.jpg)
+[![Looking south to Channing]({{ '/assets/images/18thst/south-to-channing.jpg' | relative_url }})]({{ '/assets/images/18thst/south-to-channing.jpg' | relative_url }})
 <p class="caption">Looking south to Bryant</p>
 For the stretch from Bryant to Douglas, the roadway resembles the standard form above, with the bike lane north-bound and sharrows south-bound.
 
 ### Douglas switch
-[![Looking north to Douglas](/assets/images/18thst/north-to-douglas.jpg)](/assets/images/18thst/north-to-douglas.jpg)
+[![Looking north to Douglas]({{ '/assets/images/18thst/north-to-douglas.jpg' | relative_url }})]({{ '/assets/images/18thst/north-to-douglas.jpg' | relative_url }})
 <p class="caption">Looking north to Douglas</p>
 Douglas and 18th is a three-way intersection, with the Center for Aging facility parking lot entrance on the east side just north and south of the intersection. The north-bound and south-bound bike lanes both end into sharrows in their respective direction over a blind hill at a pair of unsignalized crosswalks.
 
 This is the only switch in which the road's center line does not jump.
 
 ### Douglas to Franklin
-[![Looking south to Evarts](/assets/images/18thst/south-to-evarts.jpg)](/assets/images/18thst/south-to-evarts.jpg)
+[![Looking south to Evarts]({{ '/assets/images/18thst/south-to-evarts.jpg' | relative_url }})]({{ '/assets/images/18thst/south-to-evarts.jpg' | relative_url }})
 <p class="caption">Looking south to Evarts</p>
 For the stretch from Douglas to Franklin, the roadway resembles the standard form above, with the bike lane south-bound and sharrows north-bound.
 
 ### Franklin switch
-[![Looking south to Franklin](/assets/images/18thst/south-to-franklin.jpg)](/assets/images/18thst/south-to-franklin.jpg)
+[![Looking south to Franklin]({{ '/assets/images/18thst/south-to-franklin.jpg' | relative_url }})]({{ '/assets/images/18thst/south-to-franklin.jpg' | relative_url }})
 <p class="caption">Looking south to Franklin</p>
 At Franklin, a dip in the road makes for heightened visibility as sharrows switch to painted lanes in each direction. The center-line jumps, without a dotted guideline through the intersection.
 
 ### Franklin to Rhode Island
-[![Looking north to RIA](/assets/images/18thst/south-from-dock.jpg)](/assets/images/18thst/south-from-dock.jpg)
+[![Looking north to RIA]({{ '/assets/images/18thst/south-from-dock.jpg' | relative_url }})]({{ '/assets/images/18thst/south-from-dock.jpg' | relative_url }})
 <p class="caption">Looking south from the CaBi dock</p>
 For the stretch from Franklin to Rhode Island, the roadway resembles the standard form above with the bike lane north-bound and sharrows south-bound.
 
 ### RIA intersection
-[![Looking north to RIA](/assets/images/18thst/north-to-ria.jpg)](/assets/images/18thst/north-to-ria.jpg)
+[![Looking north to RIA]({{ '/assets/images/18thst/north-to-ria.jpg' | relative_url }})]({{ '/assets/images/18thst/north-to-ria.jpg' | relative_url }})
 <p class="caption">Looking north to RIA</p>
 Just before the Woodridge Library parking lot, an on-street Capital Bikeshare dock is present in the parking lane, and north of that, the bike lane veers into the library curb cut to make room for a left-turn pocket lane onto Rhode Island Ave.
 
 ## Adjacent roadways
 ### Montana and south
-[![Looking west from Adams](/assets/images/18thst/west-from-adams.jpg)](/assets/images/18thst/west-from-adams.jpg)
+[![Looking west from Adams]({{ '/assets/images/18thst/west-from-adams.jpg' | relative_url }})]({{ '/assets/images/18thst/west-from-adams.jpg' | relative_url }})
 <p class="caption">Looking west from Adams</p>
 A slip lane carries 18th St right on Montana.
 
-[![Looking south to Montana and W](/assets/images/18thst/south-to-montana-and-w.jpg)](/assets/images/18thst/south-to-montana-and-w.jpg)
+[![Looking south to Montana and W]({{ '/assets/images/18thst/south-to-montana-and-w.jpg' | relative_url }})]({{ '/assets/images/18thst/south-to-montana-and-w.jpg' | relative_url }})
 <p class="caption">Looking south to Montana and W</p>
 18th St itself veers right to a segment of W St largely fronting a DDOT facility and ending at a pocket park with no through access for drivers.
 

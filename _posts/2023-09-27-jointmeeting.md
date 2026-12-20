@@ -21,7 +21,7 @@ This meeting has occurred; you can [view the video here](https://dcgovict-my.sha
 - Any other community updates or suggestions welcome; [agenda](#agenda) below
 
 ## Background
-If these terms are confusing and/or you don't know if you live in 5B06 or 5C07, [visit the FAQ](/ancs/) or [the OpenANC map](https://openanc.org).
+If these terms are confusing and/or you don't know if you live in 5B06 or 5C07, [visit the FAQ]({{ '/ancs/' | relative_url }}) or [the OpenANC map](https://openanc.org).
 {: .notice--info}
 
 **This is a joint meeting of SMDs 5B06 and 5C07** to be held on **09/27/2023** starting at 7pm. **The meeting will be all virtual** over Microsoft Teams, as Woodridge Library is still closing at 8pm.
@@ -63,7 +63,7 @@ Feel free to reach out if you have suggestions for this agenda! Given the inform
   - Friends of Queens Chapel Forest Patch
   - Franklin Arms Tenant Association
   - RIA Main Street/[Art All Night](https://www.dcsquared.org/aan)
-- an update on [1800 Hamlin St NE](/issues/1800hamlin/) (ZC 23-18)
+- an update on [1800 Hamlin St NE]({{ '/issues/1800hamlin/' | relative_url }}) (ZC 23-18)
 - reserved disabled resident space on 2400 block of Girard Pl NE ([DDOT NOI-23-194-TOA](https://ddotwiki.atlassian.net/wiki/spaces/NI/pages/2238939137/NOI-23-194-TOA), [Commissioner Kapur's draft response](https://docs.google.com/document/d/1cLTD2N0kUhT_dDR5J9h5VKKL5JBwQpjCNdGA5ot5aoo/view))
 - alcohol/cannabis matters
   - DC Xtracts (new cannabis manufacturer, submitted, not yet placarded)
@@ -84,9 +84,9 @@ I can't guarantee perfect conveyence of information to every stakeholder on ever
 |method|outreach performed|
 |---|---|
 |routine scheduling|This is the recurring 5B06/5C07 meeting on the month's *fourth Wednesday*; meetings on this date and time should be expected|
-|website|This meeting information page was first posted to this website on 9/23/2023 around 10pm ET; it's also linked from the embedded (and subscribable) [5C07 calendar](/calendar/) and from [the 5C website](https://anc-5c.com/calendar/).|
+|website|This meeting information page was first posted to this website on 9/23/2023 around 10pm ET; it's also linked from the embedded (and subscribable) [5C07 calendar]({{ '/calendar/' | relative_url }}) and from [the 5C website](https://anc-5c.com/calendar/).|
 |social media|I posted about this to [Twitter](https://x.com/vj5c07/status/1705959107981627451), the [Brookland DC Facebook group](https://www.facebook.com/groups/brookand/posts/10160092503599121/), the [Woodridge DC Neighbors Facebook group](https://www.facebook.com/groups/woodridgedc/posts/1724343534706085/), and [Nextdoor](https://nextdoor.com/p/RGZdxr2Rdkmh), specifically calling out the 1800 Hamlin matter each time.|
 |[direct email](https://us9.campaign-archive.com/home/?u=208f79fec14599c11c77bc927&id=150da6f8d6)|This meeting was mentioned in the [5C07 September update](https://mailchi.mp/bbc210266cb2/anc5c07-6147315) email. I mention meetings in my monthly newsletters which I try to dispatch a few days before the Full-Commission meetings (around ten days before joint SMD meetings), though this one went out a week later than that goal; [subscribe now](https://anc5c07.us9.list-manage.com/subscribe/post) if you haven't!|
-|[paper flyer](/flyers/)|This meeting is included in my [September dispatch flyer]((/assets/documents/flyer-20230927.pdf)) as well as the [single-issue flyer for 1800 Hamlin](/assets/documents/flyer-1800hamlin-20230927.pdf), which was [distributed around the project site door-to-door](https://x.com/vj5c07/status/1707149056202440711) shortly before the meeting.|
+|[paper flyer]({{ '/flyers/' | relative_url }})|This meeting is included in my [September dispatch flyer]((/assets/documents/flyer-20230927.pdf)) as well as the [single-issue flyer for 1800 Hamlin]({{ '/assets/documents/flyer-1800hamlin-20230927.pdf' | relative_url }}), which was [distributed around the project site door-to-door](https://x.com/vj5c07/status/1707149056202440711) shortly before the meeting.|
 
 *[SMD]: Single-Member District

@@ -25,7 +25,7 @@ This traffic safety mitigation is on the boundary between 5C07 and 5B06.
 - **[Neighbors have been pushing for a new signalized crossing](#recent-advocacy-timeline) for a long time** and after I pushed hard on the idea of a new full traffic light at Thayer St (about halfway between Mills and 24th), DDOT has begun designing a HAWK signal here
 - **DDOT isn't releasing the [Signal Warrant Analysis](#traffic-signal-warrants)** that might explain why they're not moving forward with a full traffic signal; we issued [a letter on public need to review it](https://drive.google.com/file/d/11fk2Mvcf3-Mtk0-a-wjnFmG0_NCensOZ/view), but DDOT's withholding was upheld by the Mayor's office on appeal
 - **Beyond HAWK vs traffic signal,** [we should collectively push DDOT on prioritizing safety in design](#hawk-ambitions) similarly for either, and it could go a long way towards enabling safe pedestrian crossing here and allowing a later upgrade
-- **DDOT presented at a [joint 5B06/5C07 SMD meeting on 12/20](/issues/20231220-jointmeeting/)**; this was on DDOT's request to discuss further in a meeting rather than over email; we probed the warrant analysis and advocated for maximal safety in design
+- **DDOT presented at a [joint 5B06/5C07 SMD meeting on 12/20]({{ '/issues/20231220-jointmeeting/' | relative_url }})**; this was on DDOT's request to discuss further in a meeting rather than over email; we probed the warrant analysis and advocated for maximal safety in design
 - **[DDOT issued an NOI on 3/25/2024 and comments are due May 23rd](#community-action)**; this is our opportunity to ask for maximal safety, and any possible provisions to later upgrade to a full signal
 
 ## Community Action
@@ -59,7 +59,7 @@ This is a position one may wish to take:
 >(your name)<br/>
 >(your address or SMD)
 
-You can help promote this action by printing/sharing [this flyer](/assets/documents/flyer-riathayer-20240406.pdf).
+You can help promote this action by printing/sharing [this flyer]({{ '/assets/documents/flyer-riathayer-20240406.pdf' | relative_url }}).
 
 ### Timetable
 An installation like this is way too hard to get and takes way too long to deliver. If we want to maximize our return on our limited advocacy capacity, it's important to focus on where we are in the process. The past dates below are based on when DDOT has revealed information. The future dates are my best guesses based on recent similar installs (DDOT's productivity is likely decaying over time). It is not likely worth our time to try to extract predictions on future events from DDOT.
@@ -102,27 +102,27 @@ There are a number of things we should push for in the HAWK design:
 ## Present Condition
 The subject intersection is where Thayer St NE meets Rhode Island Ave NE. Thayer St is a one-way northbound street that terminates on RIA, so drivers only turn off Thayer and onto RIA, though this includes many left turns across 3-5 lanes of traffic.
 
-[![intersection from the southwest](/assets/images/riathayer/crosswalks-from-southwest.jpg)](/assets/images/riathayer/crosswalks-from-southwest.jpg)
+[![intersection from the southwest]({{ '/assets/images/riathayer/crosswalks-from-southwest.jpg' | relative_url }})]({{ '/assets/images/riathayer/crosswalks-from-southwest.jpg' | relative_url }})
 <p class="caption">intersection from the southwest</p>
 
 Thayer is narrow and grid non-conforming. It runs perpendicular to RIA for 800 feet from 24th St NE to subject intersection. The road is 18' wide with one driving lane, one left/west-side parking lane, and a single extremely narrow sidewalk running along the west side. An east side walkway exists on the northern end by RIA, but it's entirely on Family Dollar's property and this is currently used as car parking most of the time.
 
-[![Thayer St at the intersection with Woodridge St NE looking south](/assets/images/riathayer/thayer-woodridge-from-north.jpg)](/assets/images/riathayer/thayer-woodridge-from-north.jpg)
+[![Thayer St at the intersection with Woodridge St NE looking south]({{ '/assets/images/riathayer/thayer-woodridge-from-north.jpg' | relative_url }})]({{ '/assets/images/riathayer/thayer-woodridge-from-north.jpg' | relative_url }})
 <p class="caption">Thayer St at the intersection with Woodridge St NE looking south</p>
 
 The intersection has two striped crosswalks across RIA, but no signals. While pedestrian activity in this area is heavy, drivers usually do not stop or slow down for pedestrians here. To walk from the US Post office on one side of the intersection to Art Enables on the other at safe and controlled intersections, one must walk 400 feet west to Mills or 400 feet east to 24th, and back on the other side.
 
-[![west crosswalk from the northeast](/assets/images/riathayer/west-crosswalk-from-northeast.jpg)](/assets/images/riathayer/west-crosswalk-from-northeast.jpg)
+[![west crosswalk from the northeast]({{ '/assets/images/riathayer/west-crosswalk-from-northeast.jpg' | relative_url }})]({{ '/assets/images/riathayer/west-crosswalk-from-northeast.jpg' | relative_url }})
 <p class="caption">west crosswalk from the northeast</p>
 
-On the north side, the retail blocks surrounding the crosswalk have 24-hour parking. On the south side, parking is off-peak only ([though I'm hoping that will eventually change](/issues/ria-parking)), so the crosswalks spans five lanes of through traffic during those times. There are some small segments of raised median immediately east and west of the crosswalks, but no protected pedestrian refuge at the median.
+On the north side, the retail blocks surrounding the crosswalk have 24-hour parking. On the south side, parking is off-peak only ([though I'm hoping that will eventually change]({{ '/issues/ria-parking' | relative_url }})), so the crosswalks spans five lanes of through traffic during those times. There are some small segments of raised median immediately east and west of the crosswalks, but no protected pedestrian refuge at the median.
 
-[![east crosswalk from the north](/assets/images/riathayer/east-crosswalk-from-north.jpg)](/assets/images/riathayer/east-crosswalk-from-north.jpg)
+[![east crosswalk from the north]({{ '/assets/images/riathayer/east-crosswalk-from-north.jpg' | relative_url }})]({{ '/assets/images/riathayer/east-crosswalk-from-north.jpg' | relative_url }})
 <p class="caption">east crosswalk from the north</p>
 
 Despite the 24-hour parking on the north, no curb extensions have been installed, so drivers frequently park across the crosswalk, in the no parking area between the crosswalks, and in the no-parking area of the adjacent 83/86 bus stop.
 
-[![various illegally parked cars around the east crosswalk](/assets/images/riathayer/blocked-crosswalk.jpg)](/assets/images/riathayer/blocked-crosswalk.jpg)
+[![various illegally parked cars around the east crosswalk]({{ '/assets/images/riathayer/blocked-crosswalk.jpg' | relative_url }})]({{ '/assets/images/riathayer/blocked-crosswalk.jpg' | relative_url }})
 <p class="caption">various illegally parked cars around the east crosswalk</p>
 
 There are also a lot of chaotic driver manuevers occurring around the intersection.
@@ -130,12 +130,12 @@ There are also a lot of chaotic driver manuevers occurring around the intersecti
 ### Jackson and 22nd St intersections
 Immediately west of the subject intersection, Jackson St NE and 22nd St NE each terminate on the north side of RIA in quick succession. This area area splits the north side of RIA between 20th St NE and 24th St NE into two.
 
-[![Jackson St NE and 22nd St NE crosswalks along RIA from the west](/assets/images/riathayer/22nd-jackson.jpg)](/assets/images/riathayer/22nd-jackson.jpg)
+[![Jackson St NE and 22nd St NE crosswalks along RIA from the west]({{ '/assets/images/riathayer/22nd-jackson.jpg' | relative_url }})]({{ '/assets/images/riathayer/22nd-jackson.jpg' | relative_url }})
 <p class="caption">Jackson St NE and 22nd St NE crosswalks along RIA from the west</p>
 
-This corner is also planned for 45 homes, 3700 SF of retail, and around 2000 SF of outdoor patio area as part of the [2026 Jackson St NE project](/issues/2026jackson) on a gravel lot and concurrent 3200 22nd St NE project within the existing church structure behind that.
+This corner is also planned for 45 homes, 3700 SF of retail, and around 2000 SF of outdoor patio area as part of the [2026 Jackson St NE project]({{ '/issues/2026jackson' | relative_url }}) on a gravel lot and concurrent 3200 22nd St NE project within the existing church structure behind that.
 
-[![2026 Jackson rendering from southeast (BZA update)](/assets/images/2026jackson/render3.png)](/assets/images/2026jackson/render3.png)
+[![2026 Jackson rendering from southeast (BZA update)]({{ '/assets/images/2026jackson/render3.png' | relative_url }})]({{ '/assets/images/2026jackson/render3.png' | relative_url }})
 <p class="caption">2026 Jackson rendering, from the southeast</p>
 
 Drivers often make left turns to and from RIA on both 22nd St NE and Jackson St NE at high merging speeds.
@@ -143,7 +143,7 @@ Drivers often make left turns to and from RIA on both 22nd St NE and Jackson St 
 ### 22nd St crosswalk
 There are some remnants of a third crosswalk where 22nd St NE terminates on RIA on the north side of the street. Like the two Thayer St crosswalks, this crosswalk received updated crosswalk striping between [2011](https://www.google.com/maps/@38.9301272,-76.9741166,3a,75y,51.12h,76.21t/data=!3m7!1e1!3m5!1sIXyvM3CR1P7Rf51t-v8FzQ!2e0!5s20110901T000000!7i13312!8i6656?entry=ttu) and [2014](https://www.google.com/maps/@38.9301147,-76.9741402,3a,75y,51.12h,76.21t/data=!3m7!1e1!3m5!1sGa_SDTjVWDsl-gAfTjqYWg!2e0!5s20140701T000000!7i13312!8i6656?entry=ttu), but by [2015](https://www.google.com/maps/@38.9301291,-76.974119,3a,75y,51.12h,76.21t/data=!3m7!1e1!3m5!1sjS7MedhnRDYX4_YvoqTZww!2e0!5s20151101T000000!7i13312!8i6656?entry=ttu) the street was repaved without striping the 22nd St crosswalk, and sidewalk work that upgraded ramps with detectible warning pavers (aka bumpies) removed the ramps leading to the 22nd St crosswalk (due to the form of the raised concrete median across the crosswalk, this crossing was never appropriately wheelchair-accessible).
 
-[![22nd St crossing from the south](/assets/images/riathayer/22ndstcrossing-from-south.jpg)](/assets/images/riathayer/22ndstcrossing-from-south.jpg)
+[![22nd St crossing from the south]({{ '/assets/images/riathayer/22ndstcrossing-from-south.jpg' | relative_url }})]({{ '/assets/images/riathayer/22ndstcrossing-from-south.jpg' | relative_url }})
 <p class="caption">22nd St crossing from the south</p>
 
 There are, inexplicably, crosswalk signs in the median at the mostly unmarked 22nd St crossing. It's impressive if they've survived since 2015 without maintenance. The hashmarks outlining this crosswalk are fading relative to the other roadway striping around it, so it appears to have not been maintained.
@@ -162,7 +162,7 @@ Immediately east of the subject intersection, a small parking lot adjacent to Fa
 
 While a raised concrete median sort of blocks left turns into and out of the Family Dollar parking lot, in practice drivers commonly perform this manuever.
 
-[![Family Dollar parking lot entrance past the median from the north](/assets/images/riathayer/fd-cut-from-northeast.jpg)](/assets/images/riathayer/fd-cut-from-northeast.jpg)
+[![Family Dollar parking lot entrance past the median from the north]({{ '/assets/images/riathayer/fd-cut-from-northeast.jpg' | relative_url }})]({{ '/assets/images/riathayer/fd-cut-from-northeast.jpg' | relative_url }})
 <p class="caption">Family Dollar parking lot entrance past the median from the north</p>
 
 ## Recent Advocacy timeline

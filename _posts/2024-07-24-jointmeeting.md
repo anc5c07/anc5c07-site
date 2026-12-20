@@ -20,7 +20,7 @@ This meeting has occurred; you can [view the video here](https://dcgovict-my.sha
 - The meeting will be entirely virtual
 
 ## Background
-If these terms are confusing and/or you don't know if you live in 5B06 or 5C07, [visit the FAQ](/ancs/) or [the OpenANC map](https://openanc.org).
+If these terms are confusing and/or you don't know if you live in 5B06 or 5C07, [visit the FAQ]({{ '/ancs/' | relative_url }}) or [the OpenANC map](https://openanc.org).
 {: .notice--info}
 
 **This is a joint meeting of SMDs 5B06 and 5C07** to be held on **7/24/2024** starting at 7pm. **The meeting will be all virtual** over Microsoft Teams.
@@ -74,15 +74,15 @@ Feel free to reach out if you have suggestions for this agenda! Given the inform
 ## Notification History
 I can't guarantee perfect conveyence of information to every stakeholder on every occasion, but I do my best to both diversify outreach and log all of it for auditability. I'm also available through the contact methods on the footer of this webpage.
 
-[![info posted around the building](/assets/images/2001ria/posted-flyer.jpg)](/assets/images/2001ria/posted-flyer.jpg)
+[![info posted around the building]({{ '/assets/images/2001ria/posted-flyer.jpg' | relative_url }})]({{ '/assets/images/2001ria/posted-flyer.jpg' | relative_url }})
 <p class="caption">Information about 2001 RIA and this meeting posted around the building</p>
 <p/>
 |method|outreach performed|
 |---|---|
 |routine scheduling|Though there has not been a joint SMD meeting since March, this date does align with the standing fourth Wednesday schedule for these semi-regular meetings dating back to February 2023|
-|website|This meeting information page was first posted to this website on 7/17/2024 around 8pm ET; it's also linked from the embedded (and subscribable) [5C07 calendar](/calendar/) and from [the 5C website](https://anc-5c.com/calendar/).|
+|website|This meeting information page was first posted to this website on 7/17/2024 around 8pm ET; it's also linked from the embedded (and subscribable) [5C07 calendar]({{ '/calendar/' | relative_url }}) and from [the 5C website](https://anc-5c.com/calendar/).|
 |social media|Posted on [on Twitter/X](https://x.com/vj5c07/status/1815743144270405998), the [Brookland DC Facebook group](https://www.facebook.com/share/p/YBfV2M7Mnv7Nfdcj/), and on the [Woodridge DC Neighbors Facebook group](https://www.facebook.com/share/p/2HXxW1ro1UskXfWH/).|
 |[direct email](https://us9.campaign-archive.com/home/?u=208f79fec14599c11c77bc927&id=150da6f8d6)|This meeting info was included in [in my July newsletter](https://us9.campaign-archive.com/?u=208f79fec14599c11c77bc927&id=a0b0904eb3).|
-|[paper flyer](/flyers/)|This meeting is listed covered [in my July flyer](/assets/documents/flyer-20240706.pdf).|
+|[paper flyer]({{ '/flyers/' | relative_url }})|This meeting is listed covered [in my July flyer]({{ '/assets/documents/flyer-20240706.pdf' | relative_url }}).|
 
 *[SMD]: Single-Member District

@@ -23,7 +23,7 @@ Please check [Commissioner Piekara's webpage for up-to-date info](https://anc5b0
 - Any other community updates or suggestions welcome; [agenda](#agenda) below
 
 ## Background
-If these terms are confusing and/or you don't know if you live in 5B06 or 5C07, [visit the FAQ](/ancs/) or [the OpenANC map](https://openanc.org).
+If these terms are confusing and/or you don't know if you live in 5B06 or 5C07, [visit the FAQ]({{ '/ancs/' | relative_url }}) or [the OpenANC map](https://openanc.org).
 {: .notice--info}
 
 **This is a joint meeting of SMDs 5B06 and 5C07** to be held on **06/28/2023** starting at 7pm. **The meeting will be all virtual** over Microsoft Teams, as Woodridge Library has begun closing earlier for summer hours.
@@ -60,7 +60,7 @@ The meeting will be available virtually on [Microsoft Teams](https://www.microso
 ## Agenda
 Feel free to reach out if you have suggestions for this agenda! Given the informal nature of of SMD meetings, this agenda is flexible and may change anytime.
 
-- a brief discussion of [2026 Jackson's](/issues/2026jackson) modification case
+- a brief discussion of [2026 Jackson's]({{ '/issues/2026jackson' | relative_url }}) modification case
 - a discussion about [DDOT's proposed changes to 17th/Monroe](https://anc5b06.com/news-and-updates/1700monroe)
 
 ## Notification History
@@ -69,9 +69,9 @@ I can't guarantee perfect conveyence of information to every stakeholder on ever
 |method|outreach performed|
 |---|---|
 |routine scheduling|This is the recurring 5B06/5C07 meeting on the month's *fourth Wednesday*; meetings on this date and time should be expected|
-|website|This meeting information page was first posted to this website on 6/28/2023 around 12am ET; it's also linked from the embedded (and subscribable) [5C07 calendar](/calendar/) and from [the 5C website](https://anc-5c.com/calendar/).|
+|website|This meeting information page was first posted to this website on 6/28/2023 around 12am ET; it's also linked from the embedded (and subscribable) [5C07 calendar]({{ '/calendar/' | relative_url }}) and from [the 5C website](https://anc-5c.com/calendar/).|
 |social media|I did not perform heavy social media notifying about this meeting.|
 |[direct email](https://us9.campaign-archive.com/home/?u=208f79fec14599c11c77bc927&id=150da6f8d6)|This meeting was mentioned in the [5C07 June update](https://mailchi.mp/5417fd209c1e/anc5c07-6137003?e=dbd1bdfa47) email. I mention meetings in my monthly newsletters which I try to dispatch a few days before the Full-Commission meetings (around ten days before joint SMD meetings); [subscribe now](https://anc5c07.us9.list-manage.com/subscribe/post) if you haven't!|
-|[paper flyer](/flyers/)|This meeting was not included in any physical flyers, as I was expecting a summer recess at the time that I prepared [the May/June flyer](https://anc5c07.com/assets/documents/flyer-20230525.pdf).|
+|[paper flyer]({{ '/flyers/' | relative_url }})|This meeting was not included in any physical flyers, as I was expecting a summer recess at the time that I prepared [the May/June flyer](https://anc5c07.com/assets/documents/flyer-20230525.pdf).|
 
 *[SMD]: Single-Member District

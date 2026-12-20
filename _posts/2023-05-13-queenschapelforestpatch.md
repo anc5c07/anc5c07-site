@@ -33,17 +33,17 @@ Thanks to Allison Clausen and Delores Bushong, Langdon Park Forest Stewards, for
 
 The Queens Chapel Forest Patch covers the entirety of two undeveloped DC-owned plots, part of the plot containing the Model Cities and Office of Aging facilities, and four paper street segments (20th, Douglas, Channing, and Park Ave). The Model Cities building and Office of Aging facilities are to the west, with a shuttle parking facility nestled in the middle of the forest patch (built, as far as I've been able to determine, sometime in the 00's). [Langdon Elementary School](https://www.langdonelementaryschool.org/) is across Evarts to the north, and [The Ionia Whipper Home](http://ioniawhipperhome.org/about-us/) (a shelter for families experiencing homelessness) and a few detached houses are around Park Ave to the south.
 
-[![Real Property Map](/assets/images/modelcities/plats.png)](/assets/images/modelcities/plats.png)
+[![Real Property Map]({{ '/assets/images/modelcities/plats.png' | relative_url }})]({{ '/assets/images/modelcities/plats.png' | relative_url }})
 <p class="caption">Platted land, snapshotted from DC's <a href="https://dcgis.maps.arcgis.com/apps/webappviewer/index.html?id=9a5c11c11dd347cc9c05d64499cc98ee">Real Property Map</a></p>
 
 The forest patch is currently the site of frequent dumping, is minimally maintained, and is surrounded by uninviting No Trespassing/Dumping signs.
 
-[![DC Government Property](/assets/images/modelcities/no-trespassing.png)](/assets/images/modelcities/no-trespassing.png)
+[![DC Government Property]({{ '/assets/images/modelcities/no-trespassing.png' | relative_url }})]({{ '/assets/images/modelcities/no-trespassing.png' | relative_url }})
 <p class="caption">DC Government Property sign at the site</p>
 
 The forest patch sits on a slope and absorbs/filters stormwater that would otherwise flow to the PDR Zones at the bottom of the hill, ultimately reaching Hickey Run and then the Anacostia. It absorbs particulate matter and noise pollution from the PDR zones and nightlife establishments to the south (that would otherwise affect the seniors and students). It cools the air, offsetting the area's extreme [heat island effect](https://www.dcpolicycenter.org/publications/urban-heat-islands/). It helps towards [DC's 40% canopy goal](https://storymaps.arcgis.com/stories/62580ba81fc34563b1bae8e8416ee16d) and plays a part in [slowing climate change](https://www.rainforest-alliance.org/insights/how-forests-fight-climate-change/). It also provides habitat for migratory species and supports DC's ecosystem. Research also shows living near trees makes people [happier](https://www.mdpi.com/1660-4601/15/12/2804) and [healthier](https://www.washingtonpost.com/news/energy-environment/wp/2015/07/09/scientists-have-discovered-that-living-near-trees-is-good-for-your-health/).
 
-[![Forest Patch](/assets/images/modelcities/forest.jpg)](/assets/images/modelcities/forest.jpg)
+[![Forest Patch]({{ '/assets/images/modelcities/forest.jpg' | relative_url }})]({{ '/assets/images/modelcities/forest.jpg' | relative_url }})
 <p class="caption">Forest patch, looking north from Park Ave NE</p>
 
 All of this is particularly important here in Ward 5, which has outsized share of DC's PDR zones and has experienced [dramatic canopy loss in recent years](https://caseytrees.org/get-involved/conservation-easements/).

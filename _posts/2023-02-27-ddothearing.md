@@ -16,7 +16,7 @@ notes: footnotes
 - The DC Council Committee on Transportation and the Environment had a 12.5-hour hearing on DDOT performance and oversight
 - Many fellow Commissioners and residents testified; we covered a lot of topics (with many common themes)
 - The DDOT Director and Chairperson Allen were still going back and forth late into the night
-- [I testified](#my-testimony) early in the day, focusing on [Andy Cariño's fatal crash](/issues/20thst/) and 20th St generally
+- [I testified](#my-testimony) early in the day, focusing on [Andy Cariño's fatal crash]({{ '/issues/20thst/' | relative_url }}) and 20th St generally
 
 ## Media
 There are a couple version of the whole hearing available:
@@ -31,7 +31,7 @@ You can watch my testimony [on Youtube here](https://www.youtube.com/watch?v=-hZ
 <iframe width="560" height="315" src="https://www.youtube.com/embed/-hZZM4UDzlI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
 ### written
-You can see my formal submission [in PDF form here](/assets/documents/2023-02-27%20Kapur%20DDOT%20performance%20testimony.pdf).
+You can see my formal submission [in PDF form here]({{ '/assets/documents/2023-02-27%20Kapur%20DDOT%20performance%20testimony.pdf' | relative_url }}).
 
 #### text
 Chairperson Allen and members of the Committee:

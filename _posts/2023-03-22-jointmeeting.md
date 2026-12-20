@@ -44,15 +44,15 @@ Feel free to reach out if you have suggestions for this agenda!
 
 - An exploration of issues coming down the pike
   - A new Bikeshare station at 24th and Rhode Island Ave NE
-  - Probable redevelopment of [2001 Rhode Island Ave NE](/issues/2001ria/) and the push for more retail along the corridor
+  - Probable redevelopment of [2001 Rhode Island Ave NE]({{ '/issues/2001ria/' | relative_url }}) and the push for more retail along the corridor
 - Mayor's Office of Community Relations and Services (MOCRS) update
 - Presentation from Hazle Crawford at [Department of Buildings](https://dob.dc.gov/) on [illegal construction](https://dcra.kustomer.help/contact/illegal-construction-inspection-request-form-SJLMTS2PD)
-- An update on the [22nd and Franklin mudslide](/issues/22nd-franklin-mudslide/)
-- An update from Allison Clausen of [Langdon Park Neighbors](http://www.langdonparkneighbors.org) on the [Model Cities/Engine 26 redevelopment proposal](/issues/modelcities/)
+- An update on the [22nd and Franklin mudslide]({{ '/issues/22nd-franklin-mudslide/' | relative_url }})
+- An update from Allison Clausen of [Langdon Park Neighbors](http://www.langdonparkneighbors.org) on the [Model Cities/Engine 26 redevelopment proposal]({{ '/issues/modelcities/' | relative_url }})
 - Presentation from Sherin Koshy at [Friends of South Dakota Ave](https://twitter.com/FoSDANE) on efforts to improve the roadway safety of South Dakota Ave
-- A debrief from Commissioners Piekara and Kapur on the 3/15 5B and [5C](/issues/20230315-5cmeeting/) meetings
-  - both Commissions approving (with caveat) the BZA case for [2026 Jackson St NE](/issues/2026jackson/)
-  - 5B approving the BZA case for [3315 12th St NE](/issues/3315-12th/)
+- A debrief from Commissioners Piekara and Kapur on the 3/15 5B and [5C]({{ '/issues/20230315-5cmeeting/' | relative_url }}) meetings
+  - both Commissions approving (with caveat) the BZA case for [2026 Jackson St NE]({{ '/issues/2026jackson/' | relative_url }})
+  - 5B approving the BZA case for [3315 12th St NE]({{ '/issues/3315-12th/' | relative_url }})
   - 5B approving revised plans in the HPRB case for UIP’s Brookland Lanes project
   - 5C approving, with conditions, the [Public Space Committee (DC PSC) application](http://localhost:4000/issues/20230315-5cmeeting/#costco-public-space-application) for a new curb cut into the Costco parking lot
   - 5B approving [a resolution](https://docs.google.com/file/d/1Z7nMWZn_69E-rzO87vFSC2HH_mWIbatX/edit?usp=docslist_api&filetype=msword) on Councilmember Parker’s transit and traffic safety priorities
@@ -65,11 +65,11 @@ I can't guarantee perfect conveyence of information to every stakeholder on ever
 |method|outreach performed|
 |---|---|
 |routine scheduling|This is the second recurring 5B06/5C07 meeting on the month's *fourth Wednesday*; the decision to make these routine was made after the first, but going forward the expectation should exist unless otherwise notified|
-|website|This meeting information page was first posted to this website on 3/12/2023 around 10pm ET; it's also linked from the embedded (and subscribable) [5C07 calendar](/calendar/) and from [the 5C website](https://anc-5c.com/calendar/).|
+|website|This meeting information page was first posted to this website on 3/12/2023 around 10pm ET; it's also linked from the embedded (and subscribable) [5C07 calendar]({{ '/calendar/' | relative_url }}) and from [the 5C website](https://anc-5c.com/calendar/).|
 |social media|I posted this to [Twitter on 3/17](https://twitter.com/anc5c07/status/1636764893755097088), [on Nextdoor on 3/18](https://nextdoor.com/p/-MNdY8nNnCWg?utm_source=share&extras=MjM2NDU5Nw%3D%3D), and [on the Woodridge DC Neighbors Facebook group on 3/18](https://www.facebook.com/groups/woodridgedc/posts/1614887688985004/)|
 |direct email|The 5C07 [March 2023 newsletter](https://mailchi.mp/03ad1c65a72f/anc5c07?e=2c31022c82) dispatched 3/12/2023 around 9pm ET contained mention of this meeting under the top header `Upcoming Meetings`|
 |email listservs|I do not currently make use of email group listservs for meeting notices; if there is one that seems especially relevant to the 5C07 boundaries, please let me know.|
-|[paper flyer](/flyers/)|This meeting is included in my [3/18/2023 dispatch flyer](/assets/documents/flyer-20230318.pdf), which I [posted to bulletin boards](https://twitter.com/anc5c07/status/1637505422423719936) at Langdon Park and Woodridge Library on 3/19.|
+|[paper flyer]({{ '/flyers/' | relative_url }})|This meeting is included in my [3/18/2023 dispatch flyer]({{ '/assets/documents/flyer-20230318.pdf' | relative_url }}), which I [posted to bulletin boards](https://twitter.com/anc5c07/status/1637505422423719936) at Langdon Park and Woodridge Library on 3/19.|
 
 *[BZA]: Board of Zoning Adjustment
 *[DOB]: DC Department of Buildings

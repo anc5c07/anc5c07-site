@@ -18,7 +18,7 @@ last_modified_at: 2023-05-22T01:34:41
 This project is in 5C02.
 {: .notice--warning}
 
-On May 8th, FEMS indicated to Councilmember Parker that the Model Cities site was no longer being considered for the Engine 26 relocation. This was formally and officially announced on the record by FEMS at [the 5/17 ANC 5C meeting](/issues/20230517-5cmeeting/), citing issues with the cost-sharing with Department of Aging as well as not wanting a political fight. This page will remain for historical context, but check the new pages on [Engine 26](/issues/engine26) and the [Paper Street Forest Patch](/issues/paperstreetforestpatch) for further discussion.
+On May 8th, FEMS indicated to Councilmember Parker that the Model Cities site was no longer being considered for the Engine 26 relocation. This was formally and officially announced on the record by FEMS at [the 5/17 ANC 5C meeting]({{ '/issues/20230517-5cmeeting/' | relative_url }}), citing issues with the cost-sharing with Department of Aging as well as not wanting a political fight. This page will remain for historical context, but check the new pages on [Engine 26]({{ '/issues/engine26' | relative_url }}) and the [Paper Street Forest Patch]({{ '/issues/paperstreetforestpatch' | relative_url }}) for further discussion.
 {: .notice--danger}
 
 ## tl;dr
@@ -26,11 +26,11 @@ On May 8th, FEMS indicated to Councilmember Parker that the Model Cities site wa
 - There are [plans to expand](https://dgs.dc.gov/page/dacl-model-cities-wellness-center-expansion) this facility to increase services offered
 - **The Engine Company 26 building** (1340 Rhode Island Ave NE) is **planned for retirement**; it's no longer the appropriate size or located far east enough to accomodate current population size/distribution
 - **There are multiple options for replacing the firehouse**; including placing [a new one in Fort Lincoln](https://dgs.dc.gov/sites/default/files/dc/sites/dgs/event_content/attachments/ATTACHMENT%20A2%20-TECHNICAL%20REQUIREMENTS%20AND%20SUBMITTAL.pdf), or colocating one with Model Cities
-- **The [notional Model Cities/FEMS plan](/issues/modelcities/#langdonwoodridge-e26-plans)** would pave over a considerable amount of forested area in our neighborhood and create a lot of emergency vehicle traffic on our streets, presumably making traffic safety mitigations more difficult
+- **The [notional Model Cities/FEMS plan]({{ '/issues/modelcities/#langdonwoodridge-e26-plans' | relative_url }})** would pave over a considerable amount of forested area in our neighborhood and create a lot of emergency vehicle traffic on our streets, presumably making traffic safety mitigations more difficult
 - **Site selection remains in progress** with a two heavily forested DC-owned parcels under consideration and FY24 funding being critical to the trajectory of the project
 - **[You can write a letter](#community-action)** to the relevant Council Committee and Councilmember Parker to advocate that funding go towards sites that don't result in loss of tree canopy or otherwise jeopardize safety in the community.
 - **This topic was discussed heavily in the [Council committee hearing on the FEMS budget](https://dc.granicus.com/MediaPlayer.php?view_id=28&clip_id=8196);** the Mayor's budget proposal contains $3.5M for Engine 26 site selection and acquisition, a price likely too low for what many would consider an acceptable site that does not do inadvertent harm to public safety
-- **Allison Clausen of the Langdon Park Tree Stewards [testified verbally (and written)](/assets/documents/2023-03-29%20Clausen%20FEMS%20budget%20testimony.pdf)** primarily on the ecological impacts and was the only public witness testifying verbally at this hearing; [I submitted written testimony](/assets/documents/2023-03-29%20Kapur%20FEMS%20budget%20testimony.pdf) primarily on the traffic safety impacts.
+- **Allison Clausen of the Langdon Park Tree Stewards [testified verbally (and written)]({{ '/assets/documents/2023-03-29%20Clausen%20FEMS%20budget%20testimony.pdf' | relative_url }})** primarily on the ecological impacts and was the only public witness testifying verbally at this hearing; [I submitted written testimony]({{ '/assets/documents/2023-03-29%20Kapur%20FEMS%20budget%20testimony.pdf' | relative_url }}) primarily on the traffic safety impacts.
 
 ## background
 ### Model Cities
@@ -51,13 +51,13 @@ This building houses services for seniors.
 #### Current need to relocate
 The current E26 building is not large enough to support current population needs. It's also not centrally located enough for the service area, which now includes many new residents/buildings in Fort Lincoln (around the Costco).
 
-[![E26 service area](/assets/images/modelcities/fems-service.png)](/assets/images/modelcities/fems-service.png)
+[![E26 service area]({{ '/assets/images/modelcities/fems-service.png' | relative_url }})]({{ '/assets/images/modelcities/fems-service.png' | relative_url }})
 <p class="caption">E26 service area, captured from <a href="https://opendata.dc.gov/apps/DCGIS::fire-and-ems-station-locations/explore">Fire And EMS Station Locations</a> at OpenDataDC</p>
 
 In the above map, you can see the service area extending through Fort Lincoln, with the station (the west-most pin in the region) all the way to the west side. The other two pins are FEMS warehouse and fleet facilities, not dispatch facilities.
 
 ## Langdon/Woodridge E26 Plans
-At the [8/3/2022 5C07 SMD meeting](/issues/20220803-5c07meeting/), Commissioner Montague discussed receiving a very preliminary plan for a possible DC FEMS station in 5C02, just across Evarts from Langdon Elementary School.
+At the [8/3/2022 5C07 SMD meeting]({{ '/issues/20220803-5c07meeting/' | relative_url }}), Commissioner Montague discussed receiving a very preliminary plan for a possible DC FEMS station in 5C02, just across Evarts from Langdon Elementary School.
 
 These particular plans would include:
 - razing the existing Model Cities building at 1901 Evarts St NE, and replacing it with a new two-story complex with similarly-sized surface parking lot, accessed by one curb cut on Evarts St.
@@ -66,7 +66,7 @@ These particular plans would include:
 - building a FEMS station there, with a large surface parking lot in back, accessed by a second curb cut on Evarts
 - building a vehicle bay on the east side of the FEMS station, with emergency vehicles accessing from a third curb cut on Queens Chapel Rd
 
-[![Langdon FEMS proposal](/assets/images/langdon-fems-20220803.png)](/assets/images/langdon-fems-20220803.png)
+[![Langdon FEMS proposal]({{ '/assets/images/langdon-fems-20220803.png' | relative_url }})]({{ '/assets/images/langdon-fems-20220803.png' | relative_url }})
 <p class="caption">Early Site Plans</p>
 
 ### my take
@@ -78,9 +78,9 @@ I have some major concerns with this, including:
 - putting a loud emergency vehicle dispatch adjacent to a senior living facility and family shelter, which would also be disruptive
 - having emergency vehicles use 20th, Queens Chapel, and/or Franklin for egress; Commissioner Montague mentioned a community benefit of this would be more aggressive snow removal on the roads here, which I'm not compelled by at all. We need traffic calming where 20th St. cuts between Langdon Park's playground and rec center (and everywhere else), and I'd worry that additional emergency vehicles would be used by DDOT to justify not acting on that.
 - having additional curb cuts on a sidewalk where children are likely to be walking; I'm not sure why the two parking facilities couldn't share a curb cut or be consolidated entirely
-- removing parts of the [forest patch](#the-forest-patch), which would be problematic enough, but also primarily to add surface parking lots, which is an inherently poor use of the land. If this much parking is really necessary, this might be a candidate for a second underground parking garage in the neighborhood, after the one at [2026 Jackson](/issues/2026jackson/)
+- removing parts of the [forest patch](#the-forest-patch), which would be problematic enough, but also primarily to add surface parking lots, which is an inherently poor use of the land. If this much parking is really necessary, this might be a candidate for a second underground parking garage in the neighborhood, after the one at [2026 Jackson]({{ '/issues/2026jackson/' | relative_url }})
 
-[![DC Government Property](/assets/images/modelcities/no-trespassing.png)](/assets/images/modelcities/no-trespassing.png)
+[![DC Government Property]({{ '/assets/images/modelcities/no-trespassing.png' | relative_url }})]({{ '/assets/images/modelcities/no-trespassing.png' | relative_url }})
 <p class="caption">DC Government Property sign at the site</p>
 
 We should monitor this situation closely. These are DC Government buildings replacing a DC Government building, which allows both more flexibility in use, but also ideally a little more community control. We should work to make sure new construction there is community-serving and pedestrian/transit-oriented, and these plans are neither.
@@ -135,7 +135,7 @@ The agenda item reads as follows:
 > Services c/o Emeka Nwabunwanne - Owner: DC Department of General Services c/o Emeka Nwabunwanne -
 > Paving: Driveway(s) Close Existing, Driveway(s) New- Commercial # 395238
 
-[![Langdon FEMS proposal](/assets/images/modelcities/fencing.png)](/assets/images/modelcities/fencing.png)
+[![Langdon FEMS proposal]({{ '/assets/images/modelcities/fencing.png' | relative_url }})]({{ '/assets/images/modelcities/fencing.png' | relative_url }})
 <p class="caption">Construction Fencing (taken 10/3/2022)</p>
 
 While the Public Space Committee hearing concerned all three curb cuts in the notional plans, it would appear only one is being built out at this time, as part of an expansion of the Model Cities parking lot. Future use of this authorization will depend on site selection and funding of the Engine 26 relocation project, which remains in progress.
@@ -147,14 +147,14 @@ The E26 plans would disrupt a forest patch that currently sits in the area.
 
 Unlike the [Langdon Park Forest Patch](https://biologistsoup.wordpress.com/2022/10/04/a-little-more-about-langdon-forest-patch/), which is officially designated and already protected as part of Langdon Park, the patch of forest that these plans would disrupt does not have a name. For now, I'll be using the shorthand **Paper Street Patch**, after the [paper streets](https://wamu.org/story/20/02/17/paper-streets-arent-real-but-they-can-lead-to-big-problems-for-developers/) it covers.
 
-[![Real Property Map](/assets/images/modelcities/plats.png)](/assets/images/modelcities/plats.png)
+[![Real Property Map]({{ '/assets/images/modelcities/plats.png' | relative_url }})]({{ '/assets/images/modelcities/plats.png' | relative_url }})
 <p class="caption">Platted land, snapshotted from DC's <a href="https://dcgis.maps.arcgis.com/apps/webappviewer/index.html?id=9a5c11c11dd347cc9c05d64499cc98ee">Real Property Map</a></p>
 
 The Paper Street Patch covers the entirety of two undeveloped DC-owned plots, part of the plot containing the Model Cities and Office of Aging facilities, and four paper street segments (20th, Douglas, Channing, and Park Ave). The Model Cities building and Office of Aging facilities are to the west, with a shuttle parking facility nestled in the middle of the forest patch. [Langdon Elementary School](https://www.langdonelementaryschool.org/) is across Evarts to the north, and [The Ionia Whipper Home](http://ioniawhipperhome.org/about-us/) (a shelter for families experiencing homelessness) and a few detached houses are around Park Ave to the south.
 
 The forest patch is currently the site of frequent dumping, is minimally maintained, and is surrounded by uninviting No Trespassing/Dumping signs.
 
-[![Forest Patch](/assets/images/modelcities/forest.jpg)](/assets/images/modelcities/forest.jpg)
+[![Forest Patch]({{ '/assets/images/modelcities/forest.jpg' | relative_url }})]({{ '/assets/images/modelcities/forest.jpg' | relative_url }})
 <p class="caption">Forest patch, looking north from Park Ave NE</p>
 
 The forest patch sits on a slope and absorbs/filters stormwater that would otherwise flow to the PDR Zones at the bottom of the hill, ultimately reaching Hickey Run and then the Anacostia. It absorbs particulate matter and noise pollution from the PDR zones and nightlife establishments to the south (that would otherwise affect the seniors and students). It cools the air, offsetting the area's extreme [heat island effect](https://www.dcpolicycenter.org/publications/urban-heat-islands/). It helps towards [DC's 40% canopy goal](https://storymaps.arcgis.com/stories/62580ba81fc34563b1bae8e8416ee16d) and plays a part in [slowing climate change](https://www.rainforest-alliance.org/insights/how-forests-fight-climate-change/). It also provides habitat for migratory species and supports DC's ecosystem. Research also shows living near trees makes people [happier](https://www.mdpi.com/1660-4601/15/12/2804) and [healthier](https://www.washingtonpost.com/news/energy-environment/wp/2015/07/09/scientists-have-discovered-that-living-near-trees-is-good-for-your-health/).

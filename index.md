@@ -77,7 +77,7 @@ feature_row4:
   <div class="feature__item--right">
     <div class="archive__item">
         <div class="archive__item-teaser">
-          <img src="/assets/images/chuck-brown-memorial-mic.jpg" alt="Chuck Brown offer mic" />
+          <img src="{{ '/assets/images/chuck-brown-memorial-mic.jpg' | relative_url }}" alt="Chuck Brown offer mic" />
         </div>
       <div class="archive__item-body">
           <h2 class="archive__item-title" style="margin-top: 0em">Subscribe to the email list!</h2>
@@ -152,7 +152,7 @@ feature_row4:
   <div class="feature__item--left">
     <div class="archive__item">
         <div class="archive__item-teaser">
-          <img src="/assets/images/fire.jpg" alt="scary fire" />
+          <img src="{{ '/assets/images/fire.jpg' | relative_url }}" alt="scary fire" />
         </div>
       <div class="archive__item-body">
           <h2 class="archive__item-title" style="margin-top: 0em">Wait! From the Beginning Please.</h2>
@@ -160,10 +160,10 @@ feature_row4:
             <p style="margin-bottom: 0">That's what I'm here for.</p>
             <table>
               <tr><td><b>question</b></td><td><b>answer</b></td></tr>
-              <tr><td><b>5C07?</b></td><td>A small district (SMD) within DC's Ward 5 (<a href="/5c07/">more</a>)</td></tr>
-              <tr><td><b>ANC?</b></td><td>a (very) local area, body, and elected office (<a href="/ancs/">more</a>)</td></tr>
-              <tr><td><b>Ward?</b></td><td>DC has 8 Wards split into ANC areas split into SMDs (<a href="/ancs/#lexicon">more</a>)</td></tr>
-              <tr><td><b>VJ?</b></td><td>A neighbor and ANC (<a href="/vj/">more</a>)</td></tr>
+              <tr><td><b>5C07?</b></td><td>A small district (SMD) within DC's Ward 5 (<a href="{{ '/5c07/' | relative_url }}">more</a>)</td></tr>
+              <tr><td><b>ANC?</b></td><td>a (very) local area, body, and elected office (<a href="{{ '/ancs/' | relative_url }}">more</a>)</td></tr>
+              <tr><td><b>Ward?</b></td><td>DC has 8 Wards split into ANC areas split into SMDs (<a href="{{ '/ancs/#lexicon' | relative_url }}">more</a>)</td></tr>
+              <tr><td><b>VJ?</b></td><td>A neighbor and ANC (<a href="{{ '/vj/' | relative_url }}">more</a>)</td></tr>
             </table>
           </div>
       </div>

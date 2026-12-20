@@ -33,14 +33,14 @@ See, for instance, Facebook threads (like [this](https://www.facebook.com/groups
 (placeholder for a tutorial on researching TSI history and submitting FOIAs)
 
 ## Anatomy of Documents
-I recently conducted a blitz of FOIA requests concerning my request for at full traffic signal at [Rhode Island Ave NE and Thayer St NE](/issues/ria-thayer/). Documents are below.
+I recently conducted a blitz of FOIA requests concerning my request for at full traffic signal at [Rhode Island Ave NE and Thayer St NE]({{ '/issues/ria-thayer/' | relative_url }}). Documents are below.
 
 I've chosen not to redact my personal information on these since it's very much in the public record anyway, but if other folks want to contribute docs, we can be sure to fully redact.
 {: .notice--warning}
 
 |artifact|RIA/Thayer|SDA/Ingraham|Georgia/Farragut|Georgia/Hamilton|
 |---|---|---|---|---|
-|**outcome**|DDOT is currently designing a HAWK signal ([more info](/issues/ria-thayer/))|DDOT installed a HAWK and then upgraded to a full signal in 2023|DDOT installed a full signal that was finally activated in 2024 ([NOI](https://drive.google.com/file/d/1nKbkTfyNrgFTAPnQvNVD-jpjmtz3kB0D/view), [status tweet](https://x.com/ZachBIsrael/status/1745971995567661244))|DDOT installed HAWK([NOI 22-144-TESD](https://drive.google.com/file/d/15a0RH3OwhRjSui250_bCJEWy6_P7WHZA/view), [status tweet](https://x.com/ZachBIsrael/status/1742217231864385909))|
+|**outcome**|DDOT is currently designing a HAWK signal ([more info]({{ '/issues/ria-thayer/' | relative_url }}))|DDOT installed a HAWK and then upgraded to a full signal in 2023|DDOT installed a full signal that was finally activated in 2024 ([NOI](https://drive.google.com/file/d/1nKbkTfyNrgFTAPnQvNVD-jpjmtz3kB0D/view), [status tweet](https://x.com/ZachBIsrael/status/1745971995567661244))|DDOT installed HAWK([NOI 22-144-TESD](https://drive.google.com/file/d/15a0RH3OwhRjSui250_bCJEWy6_P7WHZA/view), [status tweet](https://x.com/ZachBIsrael/status/1742217231864385909))|
 |**warrant analysis**|30 pages withheld|not found<sup>1</sup>|[Georgia Avenue NW at Farragut Street NW – Signal Warrant](https://drive.google.com/file/d/1gp9fkP_MbM1TGdV7ezdc891qpXhffXzw/view)|30 pages withheld|
 |**FOIA response** (includes request text)|[2024-FOIA-01004 response](https://drive.google.com/file/d/1jurWMUdnRjtBIPgH5yfdy7wfaF7lObCG/view)|[2024-FOIA-01766 response](https://drive.google.com/file/d/1z8vaQOnVdotLzqrWAuNzawM8pGph29Bo/view)|[2023-FOIA-07224 response](https://drive.google.com/file/d/1-IIrKgj89mZCJSA9BlWogteFxU8mjfh_/view)|[2024-FOIA-01005](https://drive.google.com/file/d/18Pp0_ukFJAWs2fC9HhKJ14bBJ9t-AT47/view)|
 |**ANC issuance**|[Re: Warrant Analysis, Rhode Island Ave NE at Thayer St NE](https://drive.google.com/file/d/11fk2Mvcf3-Mtk0-a-wjnFmG0_NCensOZ/view)||||

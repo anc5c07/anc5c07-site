@@ -32,7 +32,7 @@ The meeting will be available virtually on [Microsoft Teams](https://www.microso
 ## Agenda
 - Reports from CM Parker's office (may move to later based on scheduling)
 - (tentative) an introduction from Violence Interruptors in Ward 5
-- [New Macedonia Baptist Church developments](/issues/2026jackson/)
-- [Andy Carino Fatal Crash Investigation; 20th St. NE](/issues/20thst/)
+- [New Macedonia Baptist Church developments]({{ '/issues/2026jackson/' | relative_url }})
+- [Andy Carino Fatal Crash Investigation; 20th St. NE]({{ '/issues/20thst/' | relative_url }})
 - 22nd and Franklin St. mudslide/retaining wall/sidewalk issues
 - Discussion on DDOT TSIs

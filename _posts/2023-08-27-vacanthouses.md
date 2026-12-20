@@ -34,12 +34,12 @@ last_modified_at: 2023-08-29T14:18:06
 |Blighted/"Class 4"|10%|This is a property that is not only vacant, but an active safety/health hazard|
 
 ## Inventory of these cases
-If you're aware of any vacant houses not cataloged here, please let me know. If you believe one of these is now occupied, please let me know so I can remove it. This isn't meant for areas that are eligible for mixed-use/multifamily construction; see the [Development Tracker](/development/) for those.
+If you're aware of any vacant houses not cataloged here, please let me know. If you believe one of these is now occupied, please let me know so I can remove it. This isn't meant for areas that are eligible for mixed-use/multifamily construction; see the [Development Tracker]({{ '/development/' | relative_url }}) for those.
 {: .notice--info}
 
 |address|status|timeline|other notes|
 |---|---|---|
-|<img src="/assets/images/vacant-houses/2425girard-1.jpg" width="200px"/><br>**2425 Girard Pl NE**|Blighted|**12/11/20:** last sold ($530k)<br>**10/20/2022:** last dated permit issued in Scout tracker<br>**late April 2023:** Property was partially razed, poorly secured, likely not properly permitted<br>**6/8/2023:** DOB abated excessive vegetation, trash, and debris<br>**6/26/2023:** A stop-work notice was posted|property has a side yard on an adjacent lot that may also warrant Blighted classification, adjacent lot has a roadway curb cut that should be sealed|
+|<img src="{{ '/assets/images/vacant-houses/2425girard-1.jpg' | relative_url }}" width="200px"/><br>**2425 Girard Pl NE**|Blighted|**12/11/20:** last sold ($530k)<br>**10/20/2022:** last dated permit issued in Scout tracker<br>**late April 2023:** Property was partially razed, poorly secured, likely not properly permitted<br>**6/8/2023:** DOB abated excessive vegetation, trash, and debris<br>**6/26/2023:** A stop-work notice was posted|property has a side yard on an adjacent lot that may also warrant Blighted classification, adjacent lot has a roadway curb cut that should be sealed|
 |2809 26th St NE|Blighted|**8/20/19:** last sold ($333k)<br>**3/21/20-6/12/20:** listed for sale and for rent and removed<br>**9/3/2022-present:** listed for sale ($895k)||
 |3002 24th St NE||**10/9/18:** last sold ($440.5k)||
 |1724 Franklin St NE||**August 2023:** Abatement in progress||

@@ -12,7 +12,7 @@ layout: single
 </style>
 I'm VJ or, in BOE terms, Vijay "VJ" Kapur. I have a lot to say/write, but not usually about myself.
 
-[![VJ](/assets/images/vj.jpg)](/assets/images/vj.jpg)
+[![VJ]({{ '/assets/images/vj.jpg' | relative_url }})]({{ '/assets/images/vj.jpg' | relative_url }})
 <p class="caption">VJ on the Provost rooftop</p>
 
 I am, in no particular order and among other things:

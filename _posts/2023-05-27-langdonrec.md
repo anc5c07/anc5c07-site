@@ -25,7 +25,7 @@ last_modified_at: 2024-02-20T21:51:14
 
 ## Priorities
 
-[![Gymnastics at Langdon Rec](/assets/images/langdon-park/gymnastics.jpg)](/assets/images/langdon-park/gymnastics.jpg)
+[![Gymnastics at Langdon Rec]({{ '/assets/images/langdon-park/gymnastics.jpg' | relative_url }})]({{ '/assets/images/langdon-park/gymnastics.jpg' | relative_url }})
 <p class="caption">Langdon Rec's gymnastics facility, set up in Spring 2023</p>
 
 From my perspective and through my conversations to date, present priorities I plan to push are:
@@ -48,10 +48,10 @@ A rough estimate thrown around for constructing a rec center building is $1k/SF.
 ## 11/2 meeting
 At the 11/2 meeting, folks were invited to put ideas on post-its on a board.
 
-[![11/2 meeting idea board (left)](/assets/images/langdon-rec/nov2-leftboard.jpg)](/assets/images/langdon-rec/nov2-leftboard.jpg)
+[![11/2 meeting idea board (left)]({{ '/assets/images/langdon-rec/nov2-leftboard.jpg' | relative_url }})]({{ '/assets/images/langdon-rec/nov2-leftboard.jpg' | relative_url }})
 <p class="caption">11/2 meeting idea board (left)</p>
 
-[![11/2 meeting idea board (right)](/assets/images/langdon-rec/nov2-rightboard.jpg)](/assets/images/langdon-rec/nov2-rightboard.jpg)
+[![11/2 meeting idea board (right)]({{ '/assets/images/langdon-rec/nov2-rightboard.jpg' | relative_url }})]({{ '/assets/images/langdon-rec/nov2-rightboard.jpg' | relative_url }})
 <p class="caption">11/2 meeting idea board (right)</p>
 
 Most active discussion centered more on programming than the facility itself. Topics included:

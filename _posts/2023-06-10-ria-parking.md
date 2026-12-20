@@ -40,7 +40,7 @@ Much of Georgia Ave followed this progression:
 - **2011:** curb extensions into the curbside lane were implemented for many intersections
 - **present-day:** DDOT has recommended 24/7 offset bus lanes, [currently undergoing design work for implementation](https://buspriority.ddot.dc.gov/pages/03426fcc0a3b4abf8f1c8a47a989ec38)
 
-[![Offset Bus Lane demonstration](/assets/images/offset-bus-lane.png)](/assets/images/offset-bus-lane.png)
+[![Offset Bus Lane demonstration]({{ '/assets/images/offset-bus-lane.png' | relative_url }})]({{ '/assets/images/offset-bus-lane.png' | relative_url }})
 <p class="caption">An NYCDOT rendering demonstrating curbside vs offset bus lanes (with a bus stop in a curb extension ie <a href="https://nacto.org/publication/urban-street-design-guide/street-design-elements/curb-extensions/bus-bulbs/">bus bulb</a>)</p>
 
 There are many benefits to offset bus lanes:

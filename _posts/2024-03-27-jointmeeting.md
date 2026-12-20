@@ -11,16 +11,16 @@ categories: meeting-summary
 last_modified_at: 2024-03-30T16:39:24
 notes: footnotes
 ---
-This meeting has already occurred. [You can view the video here](https://dcgovict-my.sharepoint.com/:v:/g/personal/5c07_anc_dc_gov2/EfYjW6kyoodKk6ntUMdKZIABM_4Sz7ZTfBq2n4RAnlcAuQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=qhs7m2) and see a lot of discussion points integrated into [the 2001 RIA issue](/issues/2001ria/) page.
+This meeting has already occurred. [You can view the video here](https://dcgovict-my.sharepoint.com/:v:/g/personal/5c07_anc_dc_gov2/EfYjW6kyoodKk6ntUMdKZIABM_4Sz7ZTfBq2n4RAnlcAuQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=qhs7m2) and see a lot of discussion points integrated into [the 2001 RIA issue]({{ '/issues/2001ria/' | relative_url }}) page.
 {: .notice--success}
 
 ## tl;dr
 - **joint** ([5B06](https://anc5b06.com) and 5C07) **SMD meeting**.
-- The most important matter on the agenda will be the zoning case for [2001 Rhode Island Ave NE](/issues/2001ria/)
+- The most important matter on the agenda will be the zoning case for [2001 Rhode Island Ave NE]({{ '/issues/2001ria/' | relative_url }})
 - The meeting will be entirely virtual
 
 ## Background
-If these terms are confusing and/or you don't know if you live in 5B06 or 5C07, [visit the FAQ](/ancs/) or [the OpenANC map](https://openanc.org).
+If these terms are confusing and/or you don't know if you live in 5B06 or 5C07, [visit the FAQ]({{ '/ancs/' | relative_url }}) or [the OpenANC map](https://openanc.org).
 {: .notice--info}
 
 **This is a joint meeting of SMDs 5B06 and 5C07** to be held on **3/27/2023** starting at 7pm. **The meeting will be all virtual** over Microsoft Teams.
@@ -55,7 +55,7 @@ The meeting will be available virtually on [Microsoft Teams](https://www.microso
 - **Phone Conference ID:** 955 959 030#
 
 ## Agenda
-[![info posted around the intersection](/assets/images/2001ria/rendering-far.png)](/assets/images/2001ria/rendering-far.png)
+[![info posted around the intersection]({{ '/assets/images/2001ria/rendering-far.png' | relative_url }})]({{ '/assets/images/2001ria/rendering-far.png' | relative_url }})
 <p class="caption">2001 RIA rendering</p>
 
 Feel free to reach out if you have suggestions for this agenda! Given the informal nature of of SMD meetings, this agenda is flexible and may change anytime.
@@ -64,21 +64,21 @@ Feel free to reach out if you have suggestions for this agenda! Given the inform
   - Langdon Park Neighbors
   - Friends of Queens Chapel Forest Patch
 - Presentation from Restoration Community Alliance
-- Applicant presentation on [2001 Rhode Island Ave NE](/issues/2001ria)
+- Applicant presentation on [2001 Rhode Island Ave NE]({{ '/issues/2001ria' | relative_url }})
 - public comments/questions
 
 ## Notification History
 I can't guarantee perfect conveyence of information to every stakeholder on every occasion, but I do my best to both diversify outreach and log all of it for auditability. I'm also available through the contact methods on the footer of this webpage.
 
-[![info posted around the building](/assets/images/2001ria/posted-flyer.jpg)](/assets/images/2001ria/posted-flyer.jpg)
+[![info posted around the building]({{ '/assets/images/2001ria/posted-flyer.jpg' | relative_url }})]({{ '/assets/images/2001ria/posted-flyer.jpg' | relative_url }})
 <p class="caption">Information about 2001 RIA and this meeting posted around the building</p>
 <p/>
 |method|outreach performed|
 |---|---|
 |routine scheduling|Though there has not been a joint SMD meeting since December, this date does align with the standing fourth Wednesday schedule for these semi-regular meetings dating back to February 2023|
-|website|This meeting information page was first posted to this website on 3/24/2023 around 10pm ET; it's also linked from the embedded (and subscribable) [5C07 calendar](/calendar/) and from [the 5C website](https://anc-5c.com/calendar/).|
+|website|This meeting information page was first posted to this website on 3/24/2023 around 10pm ET; it's also linked from the embedded (and subscribable) [5C07 calendar]({{ '/calendar/' | relative_url }}) and from [the 5C website](https://anc-5c.com/calendar/).|
 |social media|I posted about 2001 RIA and this meeting [on Twitter/X](https://x.com/vj5c07/status/1770850420509769960), the [Brookland DC Facebook group](https://www.facebook.com/groups/brookand/permalink/10160381796579121/), and on the [Woodridge DC Neighbors Facebook group](https://www.facebook.com/groups/woodridgedc/permalink/1834766450330459/).|
 |[direct email](https://us9.campaign-archive.com/home/?u=208f79fec14599c11c77bc927&id=150da6f8d6)|2001 RIA has been a top topic on a number of my email newsletters, and a meeting on the subject was noted as likely for March 27th [in the February newsletter](https://us9.campaign-archive.com/?u=208f79fec14599c11c77bc927&id=e94501c084).|
-|[paper flyer](/flyers/)|This meeting and the subject of 2001 RIA were covered [in a purpose-made flyer](/assets/documents/flyer-2001ria-20240321.pdf), which [I delivered by hand to nearby neighbors](https://x.com/vj5c07/status/1770850420509769960), [placed in several community locations](https://x.com/vj5c07/status/1772258349863637358), and [posted by the subject property](https://x.com/vj5c07/status/1772258349863637358).|
+|[paper flyer]({{ '/flyers/' | relative_url }})|This meeting and the subject of 2001 RIA were covered [in a purpose-made flyer]({{ '/assets/documents/flyer-2001ria-20240321.pdf' | relative_url }}), which [I delivered by hand to nearby neighbors](https://x.com/vj5c07/status/1770850420509769960), [placed in several community locations](https://x.com/vj5c07/status/1772258349863637358), and [posted by the subject property](https://x.com/vj5c07/status/1772258349863637358).|
 
 *[SMD]: Single-Member District

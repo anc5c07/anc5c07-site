@@ -10,7 +10,7 @@ A month into my first term, on February 3, 2023, 22-year-old Andy Cariño died a
 
 Over the following year, I:
 
-- Scheduled a [site visit with the DDOT Vision Zero team](/issues/20thst/#feb-15th-site-visit).
+- Scheduled a [site visit with the DDOT Vision Zero team]({{ '/issues/20thst/#feb-15th-site-visit' | relative_url }}).
 - Identified [existing treatments](https://x.com/vjkapur/status/1636452400717340673) that fit the roadway configuration and its engineering constraints.
 - [Testified before Council](https://www.youtube.com/watch?v=-hZZM4UDzlI) [twice](TODO), using the extra time afforded Commissioners.
 - Met Andy’s family at the crash site.

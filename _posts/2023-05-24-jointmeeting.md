@@ -16,11 +16,11 @@ This meeting has occurred; you can see the [video here](https://dcgovict-my.shar
 
 ## tl;dr
 - Our **monthly hybrid** (in-person and virtual) **joint** ([5B06](https://anc5b06.com) and 5C07) **SMD meeting**.
-- **We'll have presentations** from **the Commissioners**, a presentation on at least one zoning case for [Green Valley Apartments](/issues/greenvalley/)
+- **We'll have presentations** from **the Commissioners**, a presentation on at least one zoning case for [Green Valley Apartments]({{ '/issues/greenvalley/' | relative_url }})
 - Any other community updates or suggestions welcome; [agenda](#agenda) below
 
 ## Background
-If these terms are confusing and/or you don't know if you live in 5B06 or 5C07, [visit the FAQ](/ancs/) or [the OpenANC map](https://openanc.org).
+If these terms are confusing and/or you don't know if you live in 5B06 or 5C07, [visit the FAQ]({{ '/ancs/' | relative_url }}) or [the OpenANC map](https://openanc.org).
 {: .notice--info}
 
 **This is a joint meeting of SMDs 5B06 and 5C07** to be held on **05/24/2023** starting at 7pm. **The meeting will be hybrid;** in person at Woodridge Library and virtually over Microsoft Teams.
@@ -63,9 +63,9 @@ Feel free to reach out if you have suggestions for this agenda! Given the inform
 
 - Community updates
 - Update from Langdon Park Neighbors on their events
-- Update from Allison Clausen on efforts to preserve the [Paper Street Forest Patch](/issues/paperstreetforestpatch)
-- Update from Friends of [South Dakota Ave](/issues/sda/) NE (FoSDANE), including a debrief on the May 11th site visit by CM Parker and Director Lott.
-- Presentation on [Green Valley Apartments, 2412 Franklin St NE](/issues/greenvalley/); BZA case ([20948](https://app.dcoz.dc.gov/Home/ViewCase?case_id=20948)) for renovation of a nonconforming building
+- Update from Allison Clausen on efforts to preserve the [Paper Street Forest Patch]({{ '/issues/paperstreetforestpatch' | relative_url }})
+- Update from Friends of [South Dakota Ave]({{ '/issues/sda/' | relative_url }}) NE (FoSDANE), including a debrief on the May 11th site visit by CM Parker and Director Lott.
+- Presentation on [Green Valley Apartments, 2412 Franklin St NE]({{ '/issues/greenvalley/' | relative_url }}); BZA case ([20948](https://app.dcoz.dc.gov/Home/ViewCase?case_id=20948)) for renovation of a nonconforming building
 - A debrief from the Commissioners on ANC 5B and 5C actions
 
 ## Notification History
@@ -74,10 +74,10 @@ I can't guarantee perfect conveyence of information to every stakeholder on ever
 |method|outreach performed|
 |---|---|
 |routine scheduling|This is the recurring 5B06/5C07 meeting on the month's *fourth Wednesday*; meetings on this date and time should be expected|
-|website|This meeting information page was first posted to this website on 5/13/2023 around 8pm ET; it's also linked from the embedded (and subscribable) [5C07 calendar](/calendar/) and from [the 5C website](https://anc-5c.com/calendar/).|
+|website|This meeting information page was first posted to this website on 5/13/2023 around 8pm ET; it's also linked from the embedded (and subscribable) [5C07 calendar]({{ '/calendar/' | relative_url }}) and from [the 5C website](https://anc-5c.com/calendar/).|
 |social media|On the morning of 5/23, I posted about this to [Twitter](https://twitter.com/anc5c07/status/1661072730525949953), [Nextdoor](https://nextdoor.com/p/9cG7Z7m7Z2kK), and the [Brookland DC Facebook group](https://www.facebook.com/groups/brookand/posts/10159865963289121/); Theresa W. also posted to [Woodridge DC Neighbors](https://www.facebook.com/groups/woodridgedc/posts/1652679858539120/)|
 |[direct email](https://us9.campaign-archive.com/home/?u=208f79fec14599c11c77bc927&id=150da6f8d6)|This meeting was mentioned in the [5C07 May update](https://us9.campaign-archive.com/?u=208f79fec14599c11c77bc927&id=409e99a715) email. I mention meetings in my monthly newsletters which I try to dispatch a few days before the Full-Commission meetings (around ten days before joint SMD meetings); [subscribe now](https://anc5c07.us9.list-manage.com/subscribe/post) if you haven't!|
-|[paper flyer](/flyers/)|I list meetings in my monthly dispatch flyers, which I usually refresh a few days before Full-Commission meetings.|
+|[paper flyer]({{ '/flyers/' | relative_url }})|I list meetings in my monthly dispatch flyers, which I usually refresh a few days before Full-Commission meetings.|
 |email listservs|I do not currently make use of email group listservs for meeting notices; if there is one that seems especially relevant to the 5C07 boundaries, please let me know.|
 
 *[SMD]: Single-Member District

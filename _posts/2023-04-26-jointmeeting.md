@@ -20,7 +20,7 @@ This meeting has occurred; you can see the [video here](https://dcgovict-my.shar
 - Any other community updates or suggestions welcome
 
 ## Background
-If these terms are confusing and/or you don't know if you live in 5B06 or 5C07, [visit the FAQ](/ancs/) or [the OpenANC map](https://openanc.org).
+If these terms are confusing and/or you don't know if you live in 5B06 or 5C07, [visit the FAQ]({{ '/ancs/' | relative_url }}) or [the OpenANC map](https://openanc.org).
 {: .notice--info}
 
 **This is a joint meeting of SMDs 5B06 and 5C07** to be held on **4/26/2023** starting at 7pm. **The meeting will be hybrid;** in person at Woodridge Library and virtually over Microsoft Teams.
@@ -57,13 +57,13 @@ Feel free to reach out if you have suggestions for this agenda! Due to the infor
     - carrying forward of many other lines: H6 becomes DC212, all four running RIA routes get new names
 - A presentation by [Aurora Market](https://auroramarket.biz/) on their new lease of 2006 Rhode Island Ave NE (formerly Good Foods Market) and alcohol licensing matters
 - A presentation from Xscape Restaurant Lounge on their plans for 1812 Hamlin St NE (formerly SIP/1812 Lounge)
-- A presentation on the [1800 Hamlin St NE](/issues/1800hamlin/) development
-- A debrief from Commissioner Kapur on the 4/19 [5C](/issues/20230419-5cmeeting/) meeting (5B is on recess this month)
+- A presentation on the [1800 Hamlin St NE]({{ '/issues/1800hamlin/' | relative_url }}) development
+- A debrief from Commissioner Kapur on the 4/19 [5C]({{ '/issues/20230419-5cmeeting/' | relative_url }}) meeting (5B is on recess this month)
 
 ## Aurora Market
 Aurora Market is a neighborhood grocer and event space planning to soft-open on May 6th in the old Good Food Market space (2006 Rhode Island Ave NE) with a Grand Opening on June 3rd. The owners are nearby neighbors, and already operate one location in Park View (500 Irving St NW).
 
-[![Aurora Market setting up!](/assets/images/aurora/setting-up.jpg)](/assets/images/aurora/setting-up.jpg)
+[![Aurora Market setting up!]({{ '/assets/images/aurora/setting-up.jpg' | relative_url }})]({{ '/assets/images/aurora/setting-up.jpg' | relative_url }})
 <p class="caption">Aurora Market setting up!</p>
 
 They are seeking a Class B Retail license (to sell alcohol as part of grocery operations) and a Class C Tavern license (to serve alcohol in the basement event space). I'll share the ABCA placard here once it's posted. Aurora Market has voluntarily offered their existing [Settlement Agreement](https://abca.dc.gov/page/settlement-agreements) (SA) as a template ([it can be read here](https://abca.dc.gov/sites/default/files/dc/sites/abra/publication/attachments/500%20Irving%20Street%20NW%20-%203%201%202023.pdf)), and is also seeking approval for a [Stipulated License](https://abca.dc.gov/page/stipulated-licenses) (SL) to begin operating with ANC approval before they have their final licensing.
@@ -102,7 +102,7 @@ It's still unclear whether Xscape is seeking a Stipulated License or a voluntary
 The protest deadline for this application is **5/22/2023**; absent a deferral or a special meeting, any actions on this will need to be taken at **the 5/17 regular meetings**.
 
 ### Placard details
-[![posted placard on the building](/assets/images/xscape/posted-placard.jpg)](/assets/images/xscape/posted-placard.jpg)
+[![posted placard on the building]({{ '/assets/images/xscape/posted-placard.jpg' | relative_url }})]({{ '/assets/images/xscape/posted-placard.jpg' | relative_url }})
 <p class="caption">placard as posted on the building</p>
 #### Nature of Operation
 > The Establishment will be a Tavern serving tapas fusion cuisine. Total Occupancy Load is 99 with seating for 60. Sidewalk Café with 10 seats. The licensee is requesting an Entertainment Endorsement with Dancing and Cover Charge to provide live entertainment inside of premises only. Carry-out and Delivery Endorsement and Holiday Extension of Hours Endorsement.
@@ -113,13 +113,13 @@ rephrasing for clarity:
 - **7 days/week, 1am-2am:** all of the above except carry-out/delivery
 - **Fri/Sat, 2am-3am:** an additional hour of all of the above except carry-out/delivery
 
-[![full placard](/assets/images/xscape/placard.png)](/assets/images/xscape/placard.png)
+[![full placard]({{ '/assets/images/xscape/placard.png' | relative_url }})]({{ '/assets/images/xscape/placard.png' | relative_url }})
 <p class="caption">full placard as electronically noticed to the ANCs and civic group</p>
 
 ## 1800 Hamlin St NE (Pleasant Grove Baptist Church)
 This project was previously briefed to a 5C07 Single-Member District on July 13th, 2022 ([video](https://dcnet.webex.com/webappng/sites/dcnet/recording/6ce78429e525103abbff005056813512/playback)).
 
-[![rendering from the north](/assets/images/1800hamlin/2022-rendering-north.jpg)](/assets/images/1800hamlin/2022-rendering-north.jpg)
+[![rendering from the north]({{ '/assets/images/1800hamlin/2022-rendering-north.jpg' | relative_url }})]({{ '/assets/images/1800hamlin/2022-rendering-north.jpg' | relative_url }})
 <p class="caption">Rendering from the north, showing the church space in front</p>
 
 At that time, the plan was for
@@ -136,10 +136,10 @@ The latter two variances above could be done through a Board of Zoning Adjustmen
 
 The limiting factors cited for the loading zone and parking relief were the lot size and shape, and the desire to make the building more transit- and pedestrian-friendly.
 
-[![rendering from the south](/assets/images/1800hamlin/2022-rendering-south.jpg)](/assets/images/1800hamlin/2022-rendering-south.jpg)
+[![rendering from the south]({{ '/assets/images/1800hamlin/2022-rendering-south.jpg' | relative_url }})]({{ '/assets/images/1800hamlin/2022-rendering-south.jpg' | relative_url }})
 <p class="caption">Rendering from the south, showing residences as presented in July 2022</p>
 
-[![overhead map](/assets/images/1800hamlin/2022-overhead-map.jpg)](/assets/images/1800hamlin/2022-overhead-map.jpg)
+[![overhead map]({{ '/assets/images/1800hamlin/2022-overhead-map.jpg' | relative_url }})]({{ '/assets/images/1800hamlin/2022-overhead-map.jpg' | relative_url }})
 <p class="caption">overhead diagram of the building as presented in July 2022</p>
 
 ## Notification History
@@ -148,11 +148,11 @@ I can't guarantee perfect conveyence of information to every stakeholder on ever
 |method|outreach performed|
 |---|---|
 |routine scheduling|This is the third recurring 5B06/5C07 meeting on the month's *fourth Wednesday*; meetings on this date and time should be expected|
-|website|This meeting information page was first posted to this website on 4/17/2023 around 5pm ET; it's also linked from the embedded (and subscribable) [5C07 calendar](/calendar/) and from [the 5C website](https://anc-5c.com/calendar/).|
+|website|This meeting information page was first posted to this website on 4/17/2023 around 5pm ET; it's also linked from the embedded (and subscribable) [5C07 calendar]({{ '/calendar/' | relative_url }}) and from [the 5C website](https://anc-5c.com/calendar/).|
 |social media|On the morning of 4/23, I posted about this to [Twitter](https://twitter.com/anc5c07/status/1650126053224902658), [Nextdoor](https://nextdoor.com/p/m3wbfC8rwjjR), and Facebook groups [Woodridge DC Neighbors](https://www.facebook.com/groups/woodridgedc/posts/1634677150339391/) and [Brookland DC](https://www.facebook.com/groups/brookand/posts/10159806951134121/)|
 |direct email|The 5C07 [April 2023 newsletter](https://mailchi.mp/f117d1195555/anc5c07-5810999?e=2c31022c82) dispatched 4/17/2023 around 9:45pm ET contained mention of this meeting under the top header `Upcoming Meetings`|
 |email listservs|I do not currently make use of email group listservs for meeting notices; if there is one that seems especially relevant to the 5C07 boundaries, please let me know.|
-|[paper flyer](/flyers/)|This meeting is included in my [4/20/2023 dispatch flyer](/assets/documents/flyer-20230420.pdf).|
+|[paper flyer]({{ '/flyers/' | relative_url }})|This meeting is included in my [4/20/2023 dispatch flyer]({{ '/assets/documents/flyer-20230420.pdf' | relative_url }}).|
 
 *[ABCA]: DC Alcoholic Beverage and Cannabis Administration (formerly ABRA)
 *[SMD]: Single-Member District
