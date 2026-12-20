@@ -72,7 +72,7 @@ I thank you again for your time.
 <div class="footnotes" role="doc-endnotes">
   <ol>
     <li tabindex="-2" style="outline: none;">
-      <p>More media and information about this crash and the ongoing Vision Zero investigation can be found here: <a href="https://anc5c07.com/issues/20thst/">https://anc5c07.com/issues/20thst/</a></p>
+      <p>More media and information about this crash and the ongoing Vision Zero investigation can be found here: <a href="{{ '/issues/20thst/' | relative_url }}">https://anc5c07.com/issues/20thst/</a></p>
     </li>
     <li tabindex="-2" style="outline: none;">
       <p>MPD press release on this crash can be found here: <a href="https://mpdc.dc.gov/release/traffic-fatality-3000-block-20th-street-northeast">https://mpdc.dc.gov/release/traffic-fatality-3000-block-20th-street-northeast</a></p>

@@ -6,7 +6,7 @@ author_profile: false
 header:
   overlay_image: /assets/images/riathayer/from-northwest.jpg
   overlay_filter: rgba(127, 127, 127, 0.5)
-  caption: "[1800 Hamlin St NE](/assets/images/ria-thayer/from-northwest.jpg)"
+  caption: "[1800 Hamlin St NE](/assets/images/riathayer/from-northwest.jpg)"
 categories: meeting-summary
 last_modified_at: 2024-01-13T21:17:53
 notes: footnotes

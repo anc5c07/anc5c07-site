@@ -14,4 +14,4 @@
 
 [Name the unfinished task, who controls it and when to follow up.]
 
-[Project history](URL) · [Agency response](URL)
+{% comment %}[Project history](URL) · [Agency response](URL){% endcomment %}

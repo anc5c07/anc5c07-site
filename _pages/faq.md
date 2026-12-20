@@ -13,7 +13,7 @@ accordion:
 
       > consectetur adipiscing elit.
 
-      [testing](testing.com)
+      testing
 
       and:
       - item 1

@@ -40,7 +40,7 @@ In 2014, allowing stop-in driver-patrons at new businesses was a large factor in
 DDOT Curbside Management indicated to me that business concerns, including those of affected Business Improvement District (BID) organizations (which broadly would apply to [DC Squared](https://www.dcsquared.org/), the organization that administers the Rhode Island Ave Main Street and Bladensburg Road Main Street programs) would be a large consideration in ending any existing rush-hour parking restrictions.
 
 ## The Benefits of a 24/7 Parking Lane
-[![Georgia Ave NW at Webster St NW](/assets/images/georgia-bumpout.jpg)](/assets/images/georgia-bumpout.jpg)
+[![Georgia Ave NW at Webster St NW]({{ '/assets/images/georgia-bumpout.jpg' | relative_url }})]({{ '/assets/images/georgia-bumpout.jpg' | relative_url }})
 <p class="caption">A bumpout at the intersection of Georgia Ave NW and Webster St NW (photo taken during Open Streets 2022); these were built in 2011 at most intersections from Webster south along the corridor</p>
 
 A 24/7 parking lane, not hindered by the need to accommodate through traffic at any point in the day, can be augmented on the margins for other temporary or permanent uses, such as with:

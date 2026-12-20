@@ -12,12 +12,12 @@ Over the following year, I:
 
 - Scheduled a [site visit with the DDOT Vision Zero team]({{ '/issues/20thst/#feb-15th-site-visit' | relative_url }}).
 - Identified [existing treatments](https://x.com/vjkapur/status/1636452400717340673) that fit the roadway configuration and its engineering constraints.
-- [Testified before Council](https://www.youtube.com/watch?v=-hZZM4UDzlI) [twice](TODO), using the extra time afforded Commissioners.
+- [Testified before Council](https://www.youtube.com/watch?v=-hZZM4UDzlI) twice{% comment %} TODO: link twice {% endcomment %}, using the extra time afforded Commissioners.
 - Met Andy’s family at the crash site.
 - Took the issue to [The Washington Post](https://wapo.st/4ziFSxg) for its coverage of 2023’s spike in traffic fatalities.
-- Included the raised crosswalk in [ANC 5C’s Resolution on Comprehensive Public Safety](TODO).
+- Included the raised crosswalk in ANC 5C’s Resolution on Comprehensive Public Safety{% comment %} TODO: link ANC 5C’s Resolution on Comprehensive Public Safety {% endcomment %}.
 - [Cornered decisionmakers](https://x.com/vj5c07/status/1721600082796036557).
-- Wrote [countless emails and letters](TODO) to make sure this work didn’t fall through the cracks.
+- Wrote countless emails and letters{% comment %} TODO: link countless emails and letters {% endcomment %} to make sure this work didn’t fall through the cracks.
 
 The morning after my second Council testimony, I learned the work order was finally executed, and [work began days later](https://x.com/vj5c07/status/1759957491519991955?s=20).
 

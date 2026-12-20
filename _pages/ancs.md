@@ -7,10 +7,10 @@ accordion:
       ## ANCs
     content: |
       A loaded acronym that can refer to:
-      - **Advisory Neighborhood [Commissions](/ancs/#commissions)**: identified by DC Ward and a letter (e.g. **5C**) these are (very) local governing bodies
-      - **Advisory Neighborhood [Commissioners](/ancs/#commissioners)**: an elected member of a Commission
-      - *occasionally* [Neighborhood Commission Areas](/ancs/#neighborhood-commission-area), a Commission's geographic jurisidiction
-      - *occasionally* [Single Member Districts](/ancs/#single-member-district), political subdivisions of a Neighborhood Commission Area and a single Commissioner's constituency
+      - **Advisory Neighborhood [Commissions](#commissions)**: identified by DC Ward and a letter (e.g. **5C**) these are (very) local governing bodies
+      - **Advisory Neighborhood [Commissioners](#commissioner)**: an elected member of a Commission
+      - *occasionally* [Neighborhood Commission Areas](#neighborhood-commission-area), a Commission's geographic jurisidiction
+      - *occasionally* [Single Member Districts](#single-member-district), political subdivisions of a Neighborhood Commission Area and a single Commissioner's constituency
   - title: |
       ## Commissions
     content: |
@@ -21,8 +21,8 @@ accordion:
       - a result of lacking local representation pre-Home Rule
       
       A Commission
-      - serves a particular [Neighborhood Commission Area](/ancs/#neighborhood-commission-area)
-      - formally [meets](/ancs/#meetings) at least nine times a year to publicly discuss issues and pass resolutions
+      - serves a particular [Neighborhood Commission Area](#neighborhood-commission-area)
+      - formally [meets](#meetings) at least nine times a year to publicly discuss issues and pass resolutions
   - title: |
       ## Neighborhood Commission Area
     content: |
@@ -30,7 +30,7 @@ accordion:
       - **redrawn every decade** following the US Census (most recently in 2022, taking effect in 2023)
       - **one of 46** that make up the **whole of DC** (starting in 2023 and until the next redistricting)
       - **one of 5-7** in a **particular Ward**, though some are split between Wards (e.g. 3/4G and 6/8F)
-      - **further split into 2-12** [Single-Member Districts](/ancs/#single-member-district)
+      - **further split into 2-12** [Single-Member Districts](#single-member-district)
   - title: |
       ## Commissioner
     content: |
@@ -43,7 +43,7 @@ accordion:
     content: |
       Frequently shortened to **SMD**. Identified by Commission and a two-digit number (e.g. **5C07**), an SMD is:
       - a district that elects one Commissioner
-      - a subdivision of a [Neighborhood Commission Area](/ancs/#neighborhood-commission-area)
+      - a subdivision of a [Neighborhood Commission Area](#neighborhood-commission-area)
         - with each Commission containing 2-12 SMDs
           - in turn determining the number of seats in that Commission
         - for a total of 345 SMDs DC-wide in 2023
@@ -106,7 +106,7 @@ accordion:
   - title: |
       ## meetings
     content: |
-      ***For information about 5C/5C07 meetings specifically, see the [calendar page](/calendar/).***
+      ***For information about 5C/5C07 meetings specifically, see the [calendar page](../calendar/).***
       <p/>
       A lot of ANC business occurs through meetings. There are various kinds of "ANC meetings" to be aware of, including:
       - **Full Commission meetings;** also called **public meetings**, **regular meetings**, or just **ANC meetings**. These meetings:
@@ -215,6 +215,8 @@ Commissioners may also initiate recommendations for improving city services, con
 
 end of borrowed content
 {: .notice}
+
+<span id="lexicon"></span>
 
 ## I want to know more about...
 We can't do the work of making our neighborhoods and city the best they can be if we don't understand our tools. I've prepared this index of topics to let folks jump in wherever they're unclear, and check back as needed if they get lost. If you're genuinely curious and are confused by any of the below, let's discuss and we'll improve our understanding *and* these explanations together!

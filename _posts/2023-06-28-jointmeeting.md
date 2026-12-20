@@ -72,6 +72,6 @@ I can't guarantee perfect conveyence of information to every stakeholder on ever
 |website|This meeting information page was first posted to this website on 6/28/2023 around 12am ET; it's also linked from the embedded (and subscribable) [5C07 calendar]({{ '/calendar/' | relative_url }}) and from [the 5C website](https://anc-5c.com/calendar/).|
 |social media|I did not perform heavy social media notifying about this meeting.|
 |[direct email](https://us9.campaign-archive.com/home/?u=208f79fec14599c11c77bc927&id=150da6f8d6)|This meeting was mentioned in the [5C07 June update](https://mailchi.mp/5417fd209c1e/anc5c07-6137003?e=dbd1bdfa47) email. I mention meetings in my monthly newsletters which I try to dispatch a few days before the Full-Commission meetings (around ten days before joint SMD meetings); [subscribe now](https://anc5c07.us9.list-manage.com/subscribe/post) if you haven't!|
-|[paper flyer]({{ '/flyers/' | relative_url }})|This meeting was not included in any physical flyers, as I was expecting a summer recess at the time that I prepared [the May/June flyer](https://anc5c07.com/assets/documents/flyer-20230525.pdf).|
+|[paper flyer]({{ '/flyers/' | relative_url }})|This meeting was not included in any physical flyers, as I was expecting a summer recess at the time that I prepared [the May/June flyer]({{ '/assets/documents/flyer-20230525.pdf' | relative_url }}).|
 
 *[SMD]: Single-Member District

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Run in anc5c07-site. Preview by default; --apply edits; --check audits built HTML.
+"""ANC 5C07 link repair v2. Run in the repository root.
+Preview by default; --apply edits; --check audits built HTML.
 Python 3.9+. No third-party modules. Does not commit, push, or edit _config.yml.
 """
 import argparse, collections, difflib, html, os, re, sys, tempfile
@@ -14,6 +15,9 @@ mode.add_argument('--apply', action='store_true', help='write reviewed source ch
 mode.add_argument('--check', type=Path, metavar='DIR', help='audit a Jekyll output directory')
 p.add_argument('--baseurl', default='/anc5c07-site', help="use --baseurl '' for official build")
 p.add_argument('--diff', action='store_true', help='show unified source diff')
+p.add_argument('--skip-workflow',action='store_true',help='skip the GitHub Pages deployment edit')
+p.add_argument('--keep-placeholders',action='store_true',help='leave TODO and URL links in active inventory entries')
+p.add_argument('--origin',help='expected production origin when checking production metadata; e.g. https://vjkapur.com')
 p.add_argument('--hero', type=Path, help='offline copy of theme _includes/page__hero.html')
 args = p.parse_args()
 base = args.baseurl.rstrip('/')
@@ -68,6 +72,28 @@ def audit(folder):
         parser = Audit()
         parser.feed(read(f))
         parser.close()
+    if args.origin:
+        expected=args.origin.rstrip('/')+base+'/'
+        class Metadata(HTMLParser):
+            def handle_starttag(self, tag, attrs):
+                a=dict(attrs)
+                if tag=='link' and a.get('rel')=='canonical':
+                    url=a.get('href','')
+                elif tag=='meta' and a.get('property')=='og:url':
+                    url=a.get('content','')
+                elif tag=='a' and (a.get('href') or '').startswith(('https://twitter.com/intent/tweet','https://www.facebook.com/sharer','https://www.linkedin.com/shareArticle')):
+                    if expected in unquote(a['href']): return
+                    url=a['href']
+                else: return
+                if not url.startswith(expected):
+                    stats['metadata']+=1
+                    print('Wrong URL:',rel,url)
+        for f in files:
+            rel=f.relative_to(folder)
+            inspector=Metadata()
+            inspector.feed(read(f))
+            inspector.close()
+        print('Wrong canonical, og:url or share links:',stats['metadata'])
     print(f'{len(files)} HTML files; {stats["missing prefix"]} missing prefixes ({len(paths)} paths); '
           f'{stats["double prefix"]} double prefixes; {stats["missing target"]} missing targets; {stats["placeholder"]} placeholders')
     return int(bool(sum(stats.values())))
@@ -100,6 +126,8 @@ def rewrite(text, counts):
         key = 'h' if m['h'] else 'm' if m['m'] else 'a'
         val = m[key]
         path = val
+        if path.startswith(('https://anc5c07.com/issues/', 'https://anc5c07.com/assets/documents/', 'https://anc5c07.com/ancs/')):
+            path=path[len('https://anc5c07.com'):]
         if path.startswith('(/issues/') and path.endswith(')'): path = path[1:-1]
         if path.startswith('issues/'): path = '/'+path
         if not path.startswith('/') or path.startswith('//') or any(c in path for c in "{}\n\r"):
@@ -153,18 +181,57 @@ sources=set(Path('.').glob('*.md'))|set(Path('.').glob('*.html'))
 for folder in ('_pages','_posts','_includes','_layouts'):
     sources.update(f for f in Path(folder).rglob('*') if f.suffix.lower() in ('.md','.markdown','.html','.htm','.liquid'))
 captions=0
+inventory=Path('_pages/inventory.md')
+slugs=set(re.findall(r'(?m)^\s*-\s*slug:\s*["\x27]?([\w-]+)', read(inventory))) if inventory.exists() else set()
+def repairs(f,header,text,c):
+    def replace(s,old,new):
+        if old in s:
+            c['targeted']+=s.count(old)
+            return s.replace(old,new)
+        return s
+    if f==Path('_pages/ancs.md'):
+        header=replace(header,'](/ancs/#commissioners)','](#commissioner)')
+        header=replace(header,'](/ancs/#','](#')
+        header=replace(header,'](/calendar/)','](../calendar/)')
+        # Keep existing incoming #lexicon links usable.
+        if 'id="lexicon"' not in text and '{#lexicon}' not in text:
+            title='## I want to know more about...'
+            text=replace(text,title,'<span id="lexicon"></span>\n\n'+title)
+    if f==Path('_pages/faq.md'):
+        header=replace(header,'[testing](testing.com)','testing')
+    if f.name=='2023-09-20-5cmeeting.md' and Path('assets/images/5cmeeting.png').exists():
+        header=replace(header,'/assets/images/5cmeeting.jpg','/assets/images/5cmeeting.png')
+    if f.name=='2023-12-20-jointmeeting.md' and Path('assets/images/riathayer/from-northwest.jpg').exists():
+        header=replace(header,'/assets/images/ria-thayer/from-northwest.jpg','/assets/images/riathayer/from-northwest.jpg')
+    if f.name in ('2023-02-15-5cmeeting.md','2023-03-15-5cmeeting.md'):
+        for date in ('0118','0215'):
+            text=replace(text,'/issues/2022'+date+'-5cmeeting/','/issues/2023'+date+'-5cmeeting/')
+    if f.name=='2023-09-27-jointmeeting.md':
+        text=replace(text,']((/assets/documents/flyer-20230927.pdf))','](/assets/documents/flyer-20230927.pdf)')
+    if f.name=='2023-06-10-ria-parking.md':
+        text=replace(text,'](the-benefits-of-a-247-parking-lane)','](#the-benefits-of-a-247-parking-lane)')
+    if f.parent==Path('_includes/inventory') and f.stem in slugs and not args.keep_placeholders:
+        # Hide unfinished links without losing source labels or notes.
+        line='[Project history](URL) · [Agency response](URL)'
+        text=re.sub(r'(?m)^'+re.escape(line)+r'(?=\r?$)',lambda match:replace(match[0],line,'{% comment %}'+line+'{% endcomment %}'),text)
+        for label in ('twice','ANC 5C’s Resolution on Comprehensive Public Safety','countless emails and letters'):
+            text=replace(text,'['+label+'](TODO)',label+'{% comment %} TODO: link '+label+' {% endcomment %}')
+    return header,text
+
 for f in sorted(sources):
     if f == hero or f.name.lower().startswith('readme.') or f.is_symlink(): continue
     old=read(f)
     fm=re.match(r'\A\ufeff?---[ \t]*\r?\n.*?^---[ \t]*\r?(?:\n|$)',old,re.S|re.M)
-    if not fm and f.parts[0] not in ('_includes','_layouts'): continue
+    if not fm and f.parts[0] not in ('_includes','_layouts') and f.parent!=Path('_posts/repeat-content'): continue
     header=old[:fm.end()] if fm else ''
     text=old[len(header):]
     captions+=len(re.findall(r'(?m)^\s*caption:.*?(?:\]\(|href=["\x27])/assets/',header))
     c=collections.Counter()
+    header,text=repairs(f,header,text,c)
     new=header+rewrite(text,c)
     plan(f,old,new,c)
-    for i,line in enumerate(old.splitlines(),1):
+    for i,line in enumerate(new.splitlines(),1):
+        if '{% comment %}' in line or f.name in ('template.md','brief.md'): continue
         if re.search(r'\]\((?:URL|TODO)\)|\b(?:src|href)=["\x27](?:URL|TODO)["\x27]',line):
             reviews.append(f'{f}:{i}: placeholder link(s)')
         if re.search(r'\]\(the-benefits-of-a-247-parking-lane\)',line):
@@ -197,6 +264,23 @@ if captions:
         plan(hero,before,new,{'caption override':n})
     else:
         print('Caption override already installed.')
+category=Path('_pages/categories.md')
+if (not category.exists() and 'path: /categories/' in read(Path('_config.yml'))
+        and not any(re.search(r"""(?m)^permalink:\s*['"]?/categories/?['"]?\s*$""",read(f)) for f in sources if f.is_file())):
+    plan(category,'','---\nlayout: categories\ntitle: "Issues by category"\npermalink: /categories/\n---\n',{'category archive':1})
+
+wf=Path('.github/workflows/jekyll.yml')
+if not args.skip_workflow and wf.is_file():
+    old=read(wf)
+    orig='        run: bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"'
+    # Keep a single source of truth. The override lives outside the published tree.
+    replacement='''        run: |
+          printf 'url: "%s"\\n' "${{ steps.pages.outputs.origin }}" > "$RUNNER_TEMP/pages-url.yml"
+          bundle exec jekyll build --config "_config.yml,$RUNNER_TEMP/pages-url.yml" --baseurl "${{ steps.pages.outputs.base_path }}"'''
+    if orig in old.splitlines() and 'id: pages' in old and 'steps.pages.outputs.origin' not in old:
+        plan(wf,old,old.replace(orig,replacement.replace('\n','\r\n' if '\r\n' in old else '\n')),{'Pages URL':1})
+    elif 'steps.pages.outputs.origin' not in old:
+        reviews.append('Unexpected workflow format; inspect deployment origin manually.')
 for msg in reviews: print('Review:',msg)
 print(f'{"Applying" if args.apply else "Preview"}: {len(edits)} files; {dict(totals)}')
 if not args.apply:

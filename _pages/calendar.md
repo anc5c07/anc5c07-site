@@ -16,7 +16,7 @@ This calendar contains pertinent community meetings and events. If there's somet
 This calendar can be subscribed to so your calendar application of choice reflects the events here; do this by clicking the `+GoogleCalendar` button or [following these instructions](https://support.google.com/calendar/answer/37100?hl=en&co=GENIE.Platform%3DDesktop) using the email address `vjkapur5c07@gmail.com`.
 
 ## Meeting Schedules
-There are a number of routine recurring meetings to be aware of. For general information about the various types of ANC meeting, see the [`Meetings` entry on the `On ANCs` page](https://anc5c07.com/ancs/#meetings).
+There are a number of routine recurring meetings to be aware of. For general information about the various types of ANC meeting, see the [`Meetings` entry on the `On ANCs` page]({{ '/ancs/#meetings' | relative_url }}).
 - **ANC 5C Committee-of-the-Whole meetings** occur on the second Wednesday of the month *if necessary* to facilitate planning and agenda-setting for the next full-Commission meeting. These are currently virtual over WebEx. The public is legally entitled to observe these, though they are not generally forums for public engagement and cannot be used to take official actions of the Commission.
 - **ANC 5C Full-Commission meetings** occur on the third Wednesday of the month at 7pm, *excluding July, August, and December*. These are currently virtual over WebEx. [Commission meetings](https://code.dccouncil.gov/us/dc/council/code/sections/1-309.11#(b)(1)) are:
   - open to the public
