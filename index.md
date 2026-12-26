@@ -70,7 +70,8 @@ feature_row4:
     btn_label: "Read More"
     btn_class: "btn--primary"
 ---
-
+**It has been an honor to represent Single-Member District 5C07 for the past four years. I did not run for re-election in 2026, and Commissioner-elect Latoyia Allen will take office in January 2027.** I'll hand the anc5c07.com domain and this website over to her in the transition; an archive of this site and my work as Commissioner can be found at [https://anc5c07-archive.vjkapur.com](https://anc5c07-archive.vjkapur.com) -VJ.
+{: .notice--danger}
 {% include feature_row %}
 
 <div class="feature__wrapper">
